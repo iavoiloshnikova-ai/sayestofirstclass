@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>1A by I&amp;G Assistance</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="1A by I&G Assistance — Business & First Class flights at private fares.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)} body{margin:0} img{max-width:100%}
+/* Layout: one dark night-sky column; a scroll-linked airliner flies a gold route down through the four booking steps, then the page settles into calm editorial sections. Single deliberate dark look. */
+:root{
+  --ink:#0e0a07;          /* night / espresso black */
+  --tobacco:#1a130e;      /* raised surface */
+  --line:#33271d;         /* hairlines */
+  --ivory:#efe6d6;        /* main text */
+  --muted:#a39582;        /* secondary text */
+  --gold:#cbb07e;         /* muted champagne accent */
+  --gold-dim:#7d6849;
+  --nav-red:#ff4a3d;      /* port navigation light */
+  --nav-green:#3be38a;    /* starboard navigation light */
+  --display:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
+  --body:"Manrope","Helvetica Neue",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --gut-l:max(16px, env(safe-area-inset-left, 0px));
+  --gut-r:max(16px, env(safe-area-inset-right, 0px));
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--ivory);font-family:var(--body);font-size:16px;line-height:1.6;font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lang-en .ru{display:none!important}
+body:not(.lang-en) .en{display:none!important}
+a{color:inherit}
+::selection{background:var(--gold);color:var(--ink)}
+:focus-visible{outline:1px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1240px;margin-inline:auto;padding-left:var(--gut-l);padding-right:var(--gut-r)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:400}
+.eyebrow{color:var(--gold)}
+h1,h2,h3,.step .num,.why .big,.clock b,.stub .codes{font-feature-settings:"lnum" 1;font-variant-numeric:lining-nums}
+h1,h2,h3{font-family:var(--display);font-weight:300;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5.6vw,76px)}
+h3{font-size:clamp(26px,2.6vw,34px);font-weight:400}
+em{font-style:italic;color:var(--gold)}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--body);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:16px 26px;border-radius:999px;border:1px solid var(--gold);text-decoration:none;cursor:pointer;transition:background .3s,color .3s,border-color .3s;background:transparent;color:var(--ivory)}
+.btn:hover{background:var(--gold);color:var(--ink)}
+.btn.solid{background:var(--gold);color:var(--ink)}
+.btn.solid:hover{background:var(--ivory);border-color:var(--ivory)}
+.btn.ghost{border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--gold);background:transparent;color:var(--gold)}
+
+/* ---------- header ---------- */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+header.top{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;background:linear-gradient(var(--ink),rgba(14,10,7,.0));transition:background .4s}
+header.top.solid{background:rgba(14,10,7,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.logo .mark{font-family:var(--display);font-size:42px;font-weight:400;line-height:.85;color:var(--ivory);letter-spacing:.01em;font-feature-settings:"lnum" 1;font-variant-numeric:lining-nums}
+.logo .by{display:block;font-family:var(--mono);font-size:9px;line-height:1.55;letter-spacing:.2em;color:var(--muted);border-left:1px solid var(--gold-dim);padding-left:14px}
+nav.links{display:flex;gap:34px}
+nav.links a{font-size:12px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--muted);font-weight:500;transition:color .2s}
+nav.links a:hover{color:var(--ivory)}
+.top-right{display:flex;align-items:center;gap:14px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--muted);font-family:var(--mono);font-size:11px;letter-spacing:.1em;padding:8px 11px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--gold);color:var(--ink)}
+.top .btn{padding:12px 20px;font-size:11px}
+@media (max-width:960px){nav.links{display:none}}
+@media (max-width:560px){.top .btn{display:none}.logo .mark{font-size:36px}}
+
+/* ---------- flight wrapper (hero + steps) ---------- */
+#flight{position:relative}
+#route{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:1;overflow:visible}
+.hero{position:relative;z-index:2;text-align:center;padding-top:calc(150px + env(safe-area-inset-top,0px))}
+.hero .mono{color:var(--muted)}
+.hero h1{font-size:clamp(46px,8.4vw,124px);margin-top:26px}
+.hero h1 em{display:block;margin-top:.12em;font-size:.8em}
+.hl{color:var(--ink);padding:0 .14em .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(var(--gold),var(--gold)) no-repeat 0 0/100% 100%}
+@media (prefers-reduced-motion:no-preference){.hl{animation:hl-sweep 1.1s cubic-bezier(.7,0,.2,1) .5s both}}
+@keyframes hl-sweep{from{background-size:0% 100%;color:var(--gold)}55%{color:var(--gold)}to{background-size:100% 100%;color:var(--ink)}}
+.hero .sub{max-width:560px;margin:44px auto 0;color:var(--muted);font-size:17px}
+.hero .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:38px}
+#runway{position:relative;height:300px;margin-top:30px}
+.runway-label{position:absolute;left:calc(50% + 120px);top:50%;transform:translateY(-50%);text-align:left;color:var(--muted)}
+.runway-label b{display:block;font-family:var(--display);font-size:46px;font-weight:300;color:var(--ivory);letter-spacing:0;text-transform:none;line-height:1}
+@media (max-width:760px){.runway-label{left:auto;right:0;top:auto;bottom:0;transform:none;text-align:right}.runway-label b{font-size:34px}}
+
+#steps{position:relative;z-index:2}
+.step{min-height:50vh;display:flex;align-items:center}
+.step .card{max-width:min(440px,40%);transition:opacity .6s,transform .6s;opacity:.45}
+.step.on .card{opacity:1}
+.step:nth-child(even){justify-content:flex-end}
+.step .num{font-family:var(--display);font-size:clamp(110px,13vw,190px);line-height:.8;font-weight:300;color:var(--ivory);display:flex;align-items:flex-end;gap:18px}
+.step .num .mono{font-size:11px;color:var(--gold);line-height:1.5;padding-bottom:16px}
+.step h3{margin-top:22px}
+.step p{color:var(--muted);margin-top:14px;max-width:38ch}
+.step.on .num{color:var(--gold)}
+#landing{position:relative;z-index:2;min-height:42vh;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding-bottom:60px;gap:26px}
+#landing h2{max-width:14ch}
+#landing .pad{height:200px}
+@media (max-width:760px){
+  .step{min-height:44vh;padding-left:92px}
+  .step:nth-child(even){justify-content:flex-start}
+  .step .card{max-width:100%}
+  .step .num{font-size:96px}
+  #landing{align-items:flex-start;text-align:left;padding-left:92px}
+}
+
+/* ---------- plane ---------- */
+#plane{position:absolute;left:0;top:0;width:196px;height:235px;z-index:3;will-change:transform;pointer-events:none}
+#plane svg{position:relative;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 18px 24px rgba(0,0,0,.65))}
+#plane::before{content:"";position:absolute;inset:-60%;background:radial-gradient(closest-side,rgba(203,176,126,.22),rgba(203,176,126,0));}
+#plane::after{content:"";position:absolute;left:50%;top:92%;width:150px;height:240px;transform:translateX(-50%);background:radial-gradient(50% 50% at 50% 0%,rgba(255,244,220,.28),rgba(255,244,220,0));filter:blur(4px)}
+@media (max-width:760px){#plane{width:104px;height:125px}#plane::after{width:90px;height:150px}}
+.strobe{animation:strobe 1.4s infinite}
+.beacon{animation:strobe 1s .5s infinite}
+@keyframes strobe{0%,8%{opacity:1}12%,100%{opacity:0}}
+
+/* ---------- generic sections ---------- */
+section.band{padding-block:clamp(90px,12vw,160px);position:relative;z-index:2}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:64px}
+.head p{color:var(--muted);max-width:46ch;justify-self:end}
+@media (max-width:860px){.head{grid-template-columns:1fr}.head p{justify-self:start}}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.why > div{padding:34px 28px 10px 0;display:flex;flex-direction:column;gap:14px;min-width:0}
+.why > div + div{padding-left:28px;border-left:1px solid var(--line)}
+.why .big{font-family:var(--display);font-size:54px;line-height:1;color:var(--gold);font-weight:300}
+.why h3{font-size:24px}
+.why p{color:var(--muted);font-size:15px}
+@media (max-width:960px){.why{grid-template-columns:1fr 1fr}.why > div:nth-child(3){padding-left:0;border-left:0}.why > div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:560px){.why{grid-template-columns:1fr}.why > div,.why > div + div{padding-left:0;border-left:0}.why > div + div{border-top:1px solid var(--line)}}
+
+/* fares */
+.fares-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px;outline:none}
+.fares-track::-webkit-scrollbar{display:none}
+@media (max-width:960px){.fares-track{grid-auto-columns:calc((100% - 24px)/2)}}
+@media (max-width:640px){.fares-track{grid-auto-columns:86%;gap:16px}}
+.fare{scroll-snap-align:start;background:var(--tobacco);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.fare .art{display:block;width:100%;max-width:100%;aspect-ratio:400/260;height:auto}
+.fare .body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.fare .tags{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.fare .cab{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--gold-dim);color:var(--gold);padding:5px 10px;border-radius:999px}
+.fare .off{font-family:var(--mono);font-size:12px;color:var(--ink);background:var(--gold);padding:4px 9px;border-radius:999px;font-variant-numeric:tabular-nums}
+.fare h3{font-size:30px}
+.fare .meta{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.fare .price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.fare .old{color:var(--muted);text-decoration:line-through;font-variant-numeric:tabular-nums;font-size:17px}
+.fare .new{font-family:var(--display);font-size:52px;line-height:1;color:var(--ivory);font-weight:300;font-feature-settings:"lnum" 1;font-variant-numeric:lining-nums tabular-nums}
+.fare .cur{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--gold)}
+.fare .go{background:none;border:0;padding:0;text-align:left;cursor:pointer;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.fare .go:hover{color:var(--ivory)}
+.fares-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:28px;flex-wrap:wrap}
+.dots{display:flex;gap:8px}
+.dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer;transition:background .3s,width .3s}
+.dots button[aria-current="true"]{background:var(--gold);width:22px;border-radius:4px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ivory);cursor:pointer;font-size:18px;transition:border-color .2s,color .2s}
+.arrows button:hover{border-color:var(--gold);color:var(--gold)}
+.fares-note{color:var(--muted);font-size:13px;margin-top:18px;max-width:70ch}
+
+/* club / referral */
+.invite{display:flex;align-items:center;gap:8px;max-width:540px;margin:40px auto 0;padding:6px 6px 6px 22px;border:1px solid var(--gold-dim);border-radius:999px;background:rgba(26,19,14,.75)}
+.invite label{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+.invite input{flex:1;min-width:0;background:none;border:0;outline:none;color:var(--ivory);font-family:var(--body);font-size:16px;padding:12px 4px}
+.invite input::placeholder{color:#7d6f5f}
+.invite .btn{padding:13px 20px;font-size:11px;white-space:nowrap}
+.invite:focus-within{border-color:var(--gold)}
+.invite-alt{margin-top:16px;font-size:14px;color:var(--muted)}
+.invite-alt a{color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold-dim)}
+.invite-alt a:hover{color:var(--ivory)}
+@media (max-width:560px){.invite{flex-wrap:wrap;border-radius:18px;padding:14px}.invite label{width:100%}.invite input{width:100%;flex:1 1 100%;border-bottom:1px solid var(--line);padding:10px 0}.invite .btn{width:100%;justify-content:center;margin-top:6px}}
+.club{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,7vw,104px);align-items:center;margin-bottom:96px}
+.mcard{position:relative;width:100%;max-width:440px;aspect-ratio:1.586;border-radius:18px;padding:clamp(20px,3vw,30px);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;
+  background:radial-gradient(120% 90% at 85% 0%,rgba(203,176,126,.22),rgba(203,176,126,0) 55%),linear-gradient(140deg,#2b2119 0%,#120d09 52%,#1e1711 100%);
+  border:1px solid #4a3a28;box-shadow:0 40px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.07);transform:rotate(-4deg)}
+.mcard::after{content:"";position:absolute;inset:-40%;background:linear-gradient(105deg,transparent 42%,rgba(255,240,210,.10) 50%,transparent 58%);transform:translateX(-60%);animation:shine 6s ease-in-out 1s infinite}
+@keyframes shine{0%,60%{transform:translateX(-60%)}100%{transform:translateX(60%)}}
+@media (prefers-reduced-motion:reduce){.mcard::after{animation:none;opacity:0}}
+.mcard .r{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;position:relative;z-index:1}
+.mcard .mk{font-family:var(--display);font-size:clamp(48px,6vw,64px);line-height:.8;color:var(--gold);font-feature-settings:"lnum" 1;font-variant-numeric:lining-nums}
+.mcard .t{font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--muted);text-transform:uppercase;text-align:right;line-height:1.7}
+.mcard .chip{width:46px;height:34px;border-radius:7px;background:linear-gradient(135deg,#e2c891,#a8885a 60%,#d9bd85);position:relative;z-index:1;opacity:.9}
+.mcard .chip::before{content:"";position:absolute;inset:8px 0;border-top:1px solid rgba(40,28,16,.35);border-bottom:1px solid rgba(40,28,16,.35)}
+.club-text{display:flex;flex-direction:column;align-items:flex-start;gap:26px;min-width:0}
+.club-text > p{color:var(--muted);font-size:17px;max-width:48ch}
+.join{list-style:none;margin:0;padding:0;display:grid;gap:18px;counter-reset:j;width:100%;max-width:520px}
+.join li{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:baseline;border-top:1px solid var(--line);padding-top:16px;counter-increment:j}
+.join li::before{content:"0" counter(j);font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--gold)}
+.join b{display:block;font-family:var(--display);font-size:24px;font-weight:400;color:var(--ivory);margin-bottom:4px}
+.join span.d{color:var(--muted);font-size:15px}
+.trust-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.trust-head h3{font-size:clamp(28px,3vw,40px)}
+.trust-head p{color:var(--muted);max-width:44ch}
+@media (max-width:860px){.club{grid-template-columns:1fr;margin-bottom:64px}.mcard{max-width:min(340px,90%);margin-inline:auto;transform:rotate(-2.5deg)}}
+
+/* personal manager */
+.mgr{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center;margin-bottom:80px}
+.mgr-photo{margin:0;display:flex;flex-direction:column;gap:14px}
+.mgr-photo img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.mgr-photo figcaption{color:var(--muted);font-size:11px}
+.mgr-text{display:flex;flex-direction:column;align-items:flex-start;gap:28px;min-width:0}
+.mgr-text p{color:var(--muted);max-width:46ch;font-size:17px}
+@media (max-width:860px){.mgr{grid-template-columns:1fr;margin-bottom:56px}.mgr-photo{max-width:230px}}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.svc{padding:34px 28px 40px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:14px;min-width:0}
+.svc:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--line)}
+.svc .mono{color:var(--gold)}
+.svc p{color:var(--muted);font-size:15px}
+@media (max-width:860px){.services{grid-template-columns:1fr}.svc,.svc:not(:nth-child(3n+1)){padding-left:0;border-left:0}}
+
+/* request – boarding pass */
+.pass{display:grid;grid-template-columns:1fr 300px;background:var(--ivory);color:#1b140e;border-radius:18px;overflow:hidden;position:relative}
+.pass .main{padding:clamp(24px,4vw,48px);min-width:0}
+.pass .stub{border-left:2px dashed #c9bda8;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:18px;background:#e8dcc7;position:relative}
+.pass .stub::before,.pass .stub::after{content:"";position:absolute;left:-15px;width:28px;height:28px;border-radius:50%;background:var(--ink)}
+.pass .stub::before{top:-14px}.pass .stub::after{bottom:-14px}
+.pass .phead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:30px;flex-wrap:wrap}
+.pass .phead .mono{color:#6e5d47}
+.pass h3{font-size:34px;color:#1b140e}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:22px 26px}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0;position:relative}
+.ac{position:absolute;left:0;right:0;top:100%;margin:6px 0 0;padding:6px;list-style:none;background:#f8f2e8;border:1px solid #cdbfa8;border-radius:12px;box-shadow:0 24px 50px rgba(20,12,6,.35);max-height:340px;overflow-y:auto;z-index:20}
+.ac li[role=option]{display:grid;grid-template-columns:50px 1fr;gap:12px;align-items:center;padding:9px 10px;border-radius:8px;cursor:pointer}
+.ac li[role=option][aria-selected=true]{background:#e8dbc4}
+.ac .c{font-family:var(--mono);font-size:13px;letter-spacing:.06em;border:1px solid #b9ab94;border-radius:4px;text-align:center;padding:4px 0;color:#1b140e}
+.ac .grp .c{background:#1b140e;border-color:#1b140e;color:#efe6d6}
+.ac .t{font-size:15px;line-height:1.3;color:#1b140e;min-width:0}
+.ac .s{display:block;font-size:12px;color:#7a6852;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ac-head{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#7a6852;padding:8px 10px 6px}
+.ac-empty{padding:12px 10px;font-size:14px;color:#7a6852}
+.swap{position:absolute;right:-26px;bottom:6px;width:30px;height:30px;border-radius:50%;border:1px solid #b9ab94;background:var(--ivory);color:#1b140e;cursor:pointer;display:grid;place-items:center;font-size:15px;z-index:2;transition:transform .3s,background .2s}
+.swap:hover{background:#1b140e;color:var(--ivory);transform:rotate(180deg)}
+.field input[data-code]{padding-right:4px}
+@media (max-width:860px){.swap{right:0;bottom:-38px}}
+.field.full{grid-column:1/-1}
+.field label{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#7a6852}
+.field input,.field select,.field textarea{font-family:var(--body);font-size:17px;color:#1b140e;background:transparent;border:0;border-bottom:1px solid #b9ab94;padding:8px 0;border-radius:0;outline:none;width:100%;color-scheme:light}
+.field textarea{resize:vertical;min-height:44px}
+.field input:focus,.field select:focus,.field textarea:focus{border-bottom-color:#1b140e}
+.field input::placeholder,.field textarea::placeholder{color:#a8987f}
+.pass .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px;align-items:center}
+.pass .btn{border-color:#1b140e;color:#1b140e}
+.pass .btn.solid{background:#1b140e;color:var(--ivory)}
+.pass .btn.solid:hover{background:#3a2b1f;border-color:#3a2b1f}
+.pass .btn:hover{background:#1b140e;color:var(--ivory)}
+.pass .hint{font-size:13px;color:#7a6852}
+.stub .codes{display:flex;justify-content:space-between;align-items:center;gap:10px;min-width:0;font-family:var(--display);font-size:52px;line-height:1;font-weight:400}
+.stub .codes svg{width:28px;height:28px;flex:none}
+.stub .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stub .k{font-family:var(--mono);font-size:9px;letter-spacing:.2em;color:#7a6852;text-transform:uppercase}
+.stub .v{font-family:var(--mono);font-size:15px;color:#1b140e;margin-top:2px;overflow-wrap:anywhere}
+.stub .bars{margin-top:auto;height:54px;background:repeating-linear-gradient(90deg,#1b140e 0 2px,transparent 2px 4px,#1b140e 4px 5px,transparent 5px 9px,#1b140e 9px 12px,transparent 12px 14px)}
+.field input[type=date]{-webkit-appearance:none;appearance:none;min-height:42px;display:block;text-align:left}
+.field input[type=date]::-webkit-date-and-time-value{text-align:left}
+.field.datef.empty::after{content:attr(data-phtext);position:absolute;left:0;bottom:10px;font-size:17px;color:#a8987f;pointer-events:none}
+.field.datef.empty input[type=date]{color:transparent}
+.field.datef.empty input[type=date]:focus{color:#1b140e}
+.field.datef.empty:focus-within::after{display:none}
+@media (max-width:860px){
+  .pass{grid-template-columns:1fr;border-radius:16px}
+  .pass .stub{order:-1;border-left:0;border-bottom:2px dashed #c9bda8;padding:20px 22px 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,.6fr) minmax(0,.7fr);gap:14px 12px;background:#e6d9c2}
+  .pass .stub::before{left:-14px;top:auto;bottom:-15px}
+  .pass .stub::after{left:auto;right:-14px;top:auto;bottom:-15px}
+  .stub .codes{grid-column:1/-1;font-size:46px}
+  .stub .row{display:contents}
+  .stub .row.wide > div{grid-column:span 2}
+  .stub .v{font-size:13px}
+  .stub .k{letter-spacing:.14em}
+  .stub .bars{display:none}
+  .pass .main{padding:24px 22px 28px}
+  .pass .phead{margin-bottom:22px}
+  .pass h3{font-size:28px}
+  .fields{grid-template-columns:1fr 1fr;gap:20px 16px}
+  .field.wide,.field.full{grid-column:1/-1}
+  .field input,.field select,.field textarea{font-size:16px}
+  .field.datef.empty::after{font-size:16px}
+  .opt{display:none}
+  .swap{right:0;bottom:-36px;width:28px;height:28px;font-size:14px}
+  .pass .actions{flex-direction:column;align-items:stretch;margin-top:28px}
+  .pass .actions .btn{justify-content:center}
+}
+
+/* faq */
+.faq{border-top:1px solid var(--line);max-width:900px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;padding:26px 0;font-family:var(--display);font-size:clamp(22px,2.4vw,30px);font-weight:400}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--body);font-weight:300;color:var(--gold);transition:transform .3s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--muted);padding:0 0 28px;max-width:62ch}
+
+/* contact */
+.contact{text-align:center;display:flex;flex-direction:column;align-items:center;gap:28px}
+.contact h2{font-size:clamp(56px,10vw,150px)}
+.online{display:inline-flex;align-items:center;gap:14px;padding:8px 24px 8px 8px;border:1px solid var(--line);border-radius:999px;background:var(--tobacco);text-align:left}
+.online .ava{position:relative;width:56px;height:56px;flex:none}
+.online .ava{display:grid;place-items:center;border-radius:50%;background:#241a12;border:1px solid var(--gold-dim);color:var(--gold)}
+.online .ava svg{width:36px;height:36px}
+.online .ava i{position:absolute;right:0;bottom:0;width:14px;height:14px;border-radius:50%;background:var(--nav-green);box-shadow:0 0 0 3px var(--tobacco)}
+.online .ava i::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--nav-green);animation:ping 1.8s cubic-bezier(0,0,.2,1) infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.7}80%,100%{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.online .ava i::after{animation:none;opacity:0}}
+.online .ot{display:flex;flex-direction:column;gap:2px;line-height:1.3}
+.online .ot b{font-weight:500;font-size:16px;color:var(--ivory)}
+.online .ot small{font-size:13px;color:var(--muted)}
+.reach{display:flex;gap:40px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+.reach div{display:flex;flex-direction:column;gap:6px;align-items:center}
+.reach .v{font-size:18px;user-select:all}
+.reach .mono{color:var(--muted);font-size:10px}
+
+footer{border-top:1px solid var(--line);padding-block:40px calc(40px + env(safe-area-inset-bottom,0px));position:relative;z-index:2}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+footer .mono{font-size:10px}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .strobe,.beacon{animation:none;opacity:.9}
+  .step .card{transition:none}
+}
+</style>
+
+</head>
+<body>
+<script>document.body.classList.add('lang-ru')</script>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#flight" aria-label="1A by I&amp;G Assistance">
+      <span class="mark">1A</span>
+      <span class="by">BY I&amp;G<br>ASSISTANCE</span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#steps"><span class="ru">Как это работает</span><span class="en">How it works</span></a>
+      <a href="#club"><span class="ru">Клуб</span><span class="en">Club</span></a>
+      <a href="#why"><span class="ru">Почему мы</span><span class="en">Why us</span></a>
+      <a href="#services"><span class="ru">Услуги</span><span class="en">Services</span></a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="top-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn" href="#request"><span class="ru">Запросить перелёт</span><span class="en">Request a flight</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div id="flight">
+  <svg id="route" aria-hidden="true">
+    <defs>
+      <clipPath id="clipTrail"><rect id="rTrail" x="-50" y="0" width="5000" height="0"/></clipPath>
+      <clipPath id="clipAhead"><rect id="rAhead" x="-50" y="0" width="5000" height="0"/></clipPath>
+    </defs>
+    <path id="ahead" fill="none" stroke="#5a4835" stroke-width="1" stroke-dasharray="2 9" clip-path="url(#clipAhead)"/>
+    <path id="trailGlow" fill="none" stroke="#cbb07e" stroke-opacity=".12" stroke-width="10" stroke-linecap="round" clip-path="url(#clipTrail)"/>
+    <path id="trail" fill="none" stroke="#cbb07e" stroke-opacity=".75" stroke-width="1.4" clip-path="url(#clipTrail)"/>
+  </svg>
+
+  <div id="plane" aria-hidden="true">
+    <!-- top-down long-range business jet, nose pointing down (direction of travel) -->
+    <svg viewBox="0 0 200 240">
+      <defs>
+        <linearGradient id="gFus" x1="0" x2="1">
+          <stop offset="0" stop-color="#8e9298"/><stop offset=".42" stop-color="#f4f5f6"/><stop offset=".55" stop-color="#ffffff"/><stop offset="1" stop-color="#8e9298"/>
+        </linearGradient>
+        <linearGradient id="gNose" x1="0" x2="1">
+          <stop offset="0" stop-color="#060709"/><stop offset=".48" stop-color="#3d434c"/><stop offset=".56" stop-color="#22262c"/><stop offset="1" stop-color="#060709"/>
+        </linearGradient>
+        <linearGradient id="gWingR" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#eef0f2"/><stop offset="1" stop-color="#a4a9b0"/>
+        </linearGradient>
+        <linearGradient id="gWingL" x1="1" y1="1" x2="0" y2="0">
+          <stop offset="0" stop-color="#eef0f2"/><stop offset="1" stop-color="#a4a9b0"/>
+        </linearGradient>
+        <linearGradient id="gEng" x1="0" x2="1">
+          <stop offset="0" stop-color="#7f848b"/><stop offset=".5" stop-color="#f3f4f5"/><stop offset="1" stop-color="#7f848b"/>
+        </linearGradient>
+        <radialGradient id="gLight"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+        <radialGradient id="gRed"><stop offset="0" stop-color="#ff4a3d"/><stop offset="1" stop-color="#ff4a3d" stop-opacity="0"/></radialGradient>
+        <radialGradient id="gGreen"><stop offset="0" stop-color="#3be38a"/><stop offset="1" stop-color="#3be38a" stop-opacity="0"/></radialGradient>
+      </defs>
+      <!-- swept wings with upturned winglets -->
+      <path d="M108,152 C132,138 164,114 186,96 L189,88 C164,100 134,114 108,122 Z" fill="url(#gWingR)"/>
+      <path d="M92,152 C68,138 36,114 14,96 L11,88 C36,100 66,114 92,122 Z" fill="url(#gWingL)"/>
+      <path d="M185,97 L189.5,87 L194,70 L191.4,70 L186.6,86 Z" fill="#c3c7cc"/>
+      <path d="M15,97 L10.5,87 L6,70 L8.6,70 L13.4,86 Z" fill="#c3c7cc"/>
+      <path d="M116,124 L180,97" stroke="#8d939a" stroke-width=".6" fill="none"/>
+      <path d="M84,124 L20,97" stroke="#8d939a" stroke-width=".6" fill="none"/>
+      <!-- wing-to-body fairing -->
+      <ellipse cx="100" cy="138" rx="12.5" ry="24" fill="url(#gFus)"/>
+      <!-- fuselage -->
+      <path d="M91,52 C91,26 96,10 100,6 C104,10 109,26 109,52 L109,178 C109,205 104,226 100,234 C96,226 91,205 91,178 Z" fill="url(#gFus)"/>
+      <!-- gloss-black nose sweeping back along the crown, with a silver pinstripe -->
+      <path d="M91,186 C92,170 96,146 99.3,122 L100.7,122 C104,146 108,170 109,186 C109,207 104,226 100,234 C96,226 91,207 91,186 Z" fill="url(#gNose)"/>
+      <path d="M90.4,192 C91.4,172 95.4,146 98.8,118 M109.6,192 C108.6,172 104.6,146 101.2,118" stroke="#d9dde2" stroke-width=".9" fill="none" stroke-linecap="round"/>
+      <path d="M94,210 Q100,216 106,210 L104.6,205 Q100,209.5 95.4,205 Z" fill="#9aa6b4" fill-opacity=".55"/>
+      <path d="M97,190 L98.6,160" stroke="#ffffff" stroke-opacity=".18" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- rear-mounted engines on pylons -->
+      <rect x="107" y="56" width="8" height="10" rx="2" fill="#b9bec4"/>
+      <rect x="85" y="56" width="8" height="10" rx="2" fill="#b9bec4"/>
+      <rect x="113" y="38" width="15" height="42" rx="7.5" fill="url(#gEng)"/>
+      <rect x="72" y="38" width="15" height="42" rx="7.5" fill="url(#gEng)"/>
+      <ellipse cx="120.5" cy="79" rx="6" ry="2.2" fill="#15161a"/>
+      <ellipse cx="79.5" cy="79" rx="6" ry="2.2" fill="#15161a"/>
+      <ellipse cx="120.5" cy="39.5" rx="4.6" ry="1.5" fill="#3b3e44"/>
+      <ellipse cx="79.5" cy="39.5" rx="4.6" ry="1.5" fill="#3b3e44"/>
+      <!-- fin and T-tail -->
+      <rect x="98.8" y="6" width="2.4" height="48" rx="1.2" fill="#23262c"/>
+      <path d="M101,22 C116,17 132,11 146,6 L147,1 C132,4 116,8 101,12 Z" fill="url(#gWingR)"/>
+      <path d="M99,22 C84,17 68,11 54,6 L53,1 C68,4 84,8 99,12 Z" fill="url(#gWingL)"/>
+      <rect x="98.6" y="9" width="2.8" height="14" rx="1.4" fill="#cbb07e"/>
+      <!-- navigation lights: nose down, so port (red) is on the viewer's right -->
+      <circle cx="190" cy="91" r="9" fill="url(#gRed)"/><circle cx="190" cy="91" r="2" fill="#ff4a3d"/>
+      <circle cx="10" cy="91" r="9" fill="url(#gGreen)"/><circle cx="10" cy="91" r="2" fill="#3be38a"/>
+      <g class="strobe"><circle cx="193" cy="71" r="11" fill="url(#gLight)"/><circle cx="7" cy="71" r="11" fill="url(#gLight)"/><circle cx="100" cy="4" r="9" fill="url(#gLight)"/></g>
+      <g class="beacon"><circle cx="100" cy="100" r="8" fill="url(#gRed)"/><circle cx="100" cy="100" r="1.6" fill="#ff4a3d"/></g>
+    </svg>
+  </div>
+
+  <section class="hero wrap">
+    <p class="mono"><span class="ru">1A Private Club · только по рекомендации</span><span class="en">1A Private Club · By referral only</span></p>
+        <h1><span class="ru">Бизнес и Первый класс<em><span class="hl">ниже официального тарифа</span></em></span><span class="en">Business &amp; First Class<em><span class="hl">below the published fare</span></em></span></h1>
+    <p class="sub"><span class="ru">Тот же рейс и то же кресло — на 30–50% меньше, чем на сайте авиакомпании. Билет на ваше имя и личный менеджер на связи 24/7.</span><span class="en">The same flight and the same seat for 30–50% less than on the airline’s website. A ticket in your name and a personal manager on call 24/7.</span></p>
+    <form class="invite" id="inviteForm" novalidate>
+      <label for="inv-ref"><span class="ru">Вас рекомендовал</span><span class="en">Referred by</span></label>
+      <input id="inv-ref" autocomplete="off" data-ph-ru="имя участника или партнёра" data-ph-en="member or partner name" placeholder="имя участника или партнёра">
+      <button class="btn solid" type="submit"><span class="ru">Войти в клуб</span><span class="en">Enter the club</span></button>
+    </form>
+    <p class="invite-alt"><span class="ru">Нет рекомендации?</span><span class="en">No referral?</span> <a href="#request" data-noref><span class="ru">Запросить приглашение</span><span class="en">Request an invitation</span></a></p>
+    <div id="runway">
+      <div class="runway-label mono"><b><span class="ru">4 шага</span><span class="en">4 steps</span></b><span class="ru">до борта ↓</span><span class="en">to boarding ↓</span></div>
+    </div>
+  </section>
+
+  <section id="steps" class="wrap" aria-label="How it works">
+    <div class="step"><div class="card">
+      <div class="num">1<span class="mono">Check-in</span></div>
+      <h3><span class="ru">Напишите нам</span><span class="en">Send us your route</span></h3>
+      <p><span class="ru">Маршрут, даты и класс — в WhatsApp или через форму ниже. Ответим в течение 5 минут.</span><span class="en">Route, dates and cabin, by WhatsApp or the form below. We reply within five minutes.</span></p>
+    </div></div>
+    <div class="step"><div class="card">
+      <div class="num">2<span class="mono">Boarding</span></div>
+      <h3><span class="ru">Выберите вариант</span><span class="en">Choose your option</span></h3>
+      <p><span class="ru">Подберём рейсы ведущих мировых авиакомпаний и пришлём итоговую цену.</span><span class="en">We pick flights from the world’s leading airlines and send you the final price.</span></p>
+    </div></div>
+    <div class="step"><div class="card">
+      <div class="num">3<span class="mono">Take-off</span></div>
+      <h3><span class="ru">Подтвердите</span><span class="en">Confirm</span></h3>
+      <p><span class="ru">Нужен только паспорт. Билет оформляется на ваше имя — в течение часа он у вас. Оплата любым удобным способом.</span><span class="en">All we need is a passport. The ticket is issued in your name and is with you within the hour. Pay whichever way suits you.</span></p>
+    </div></div>
+    <div class="step"><div class="card">
+      <div class="num">4<span class="mono">Arrival</span></div>
+      <h3><span class="ru">Наслаждайтесь полётом</span><span class="en">Enjoy the flight</span></h3>
+      <p><span class="ru">Бронь видна в приложении авиакомпании. Багаж, место, лаунж и шофёр уже включены.</span><span class="en">Your booking shows in the airline’s app. Baggage, seat, lounge and chauffeur are already included.</span></p>
+    </div></div>
+  </section>
+
+  <div id="landing" class="wrap">
+    <p class="mono eyebrow"><span class="ru">Посадка</span><span class="en">Landed</span></p>
+    <h2><span class="ru">Самый простой путь <em>в бизнес-класс</em></span><span class="en">The easiest way <em>to the front cabin</em></span></h2>
+    <a class="btn" href="#request"><span class="ru">Начать с маршрута</span><span class="en">Start with your route</span></a>
+  </div>
+</div>
+
+<section class="band" id="club">
+  <div class="wrap">
+    <div class="club">
+      <div class="mcard" aria-hidden="true">
+        <div class="r"><span class="mk">1A</span><span class="t">Private Club<br>by I&amp;G Assistance</span></div>
+        <span class="chip"></span>
+        <div class="r"><span class="t" style="text-align:left">Member<br>By invitation</span><span class="t">Business<br>&amp; First</span></div>
+      </div>
+      <div class="club-text">
+        <p class="mono eyebrow">1A Private Club</p>
+        <h2><span class="ru">Закрытый клуб. <em>Только для своих.</em></span><span class="en">A private club. <em>By referral only.</em></span></h2>
+        <p><span class="ru">Мы не продаём билеты публично. Частных тарифов немного, поэтому мы бережём их для тех, кого рекомендовали наши клиенты и партнёры.</span><span class="en">We don’t sell tickets publicly. Private fares are limited, so we keep them for people referred by our clients and partners.</span></p>
+        <ol class="join">
+          <li><span><b><span class="ru">Рекомендация</span><span class="en">Referral</span></b><span class="d"><span class="ru">Укажите, кто вас пригласил: участник клуба или наш партнёр.</span><span class="en">Tell us who referred you: a club member or one of our partners.</span></span></span></li>
+          <li><span><b><span class="ru">Знакомство</span><span class="en">Introduction</span></b><span class="d"><span class="ru">За вами закрепляется личный менеджер и запоминает ваши предпочтения.</span><span class="en">A personal manager is assigned to you and learns your preferences.</span></span></span></li>
+          <li><span><b><span class="ru">Доступ</span><span class="en">Access</span></b><span class="d"><span class="ru">Частные тарифы на все будущие перелёты — для вас, семьи и команды.</span><span class="en">Private fares on every future flight, for you, your family and your team.</span></span></span></li>
+        </ol>
+        <a class="btn" href="#request" data-noref><span class="ru">Нет рекомендации? Запросить приглашение</span><span class="en">No referral? Request an invitation</span></a>
+      </div>
+    </div>
+    <div class="trust-head">
+      <h3><span class="ru">Закрыто, <em>но прозрачно</em></span><span class="en">Private, <em>not secretive</em></span></h3>
+      <p><span class="ru">Всё, что вы получаете, можно проверить самостоятельно — без нас.</span><span class="en">Everything you get can be checked independently, without us.</span></p>
+    </div>
+    <div class="why">
+      <div><span class="big">0</span><h3><span class="ru">Без предоплаты</span><span class="en">No prepayment</span></h3><p><span class="ru">Сначала бронь появляется на ваше имя в приложении авиакомпании — и только потом вы оплачиваете.</span><span class="en">The booking appears in your name in the airline’s app first, and only then do you pay.</span></p></div>
+      <div><span class="big">FZE</span><h3><span class="ru">Компания в ОАЭ</span><span class="en">A UAE company</span></h3><p><span class="ru">Вы платите по инвойсу I and G Assistance FZE, а не переводом частному лицу.</span><span class="en">You pay an invoice from I and G Assistance FZE, never a transfer to a private person.</span></p></div>
+      <div><span class="big">100+</span><h3><span class="ru">Билетов в месяц</span><span class="en">Tickets a month</span></h3><p><span class="ru">Столько перелётов мы оформляем для участников клуба каждый месяц.</span><span class="en">That’s how many flights we arrange for club members every month.</span></p></div>
+      <div><span class="big">1:1</span><h3><span class="ru">Основатель на связи</span><span class="en">The founder is reachable</span></h3><p><span class="ru">Клуб лично ведёт Ирина Андреева, а за вами закреплён менеджер.</span><span class="en">Irina Andreeva runs the club personally, and a manager is assigned to you.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="why" style="padding-top:0">
+  <div class="wrap">
+    <div class="mgr">
+      <figure class="mgr-photo">
+        <img src="data:image/jpeg;base64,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" alt="Ирина Андреева" width="720" height="900" loading="lazy" decoding="async">
+        <figcaption class="mono"><span class="ru">Ирина Андреева · основатель</span><span class="en">Irina Andreeva · Founder</span></figcaption>
+      </figure>
+      <div class="mgr-text">
+        <h2><span class="ru">Ваш личный менеджер <em>в мире перелётов</em></span><span class="en">Your personal manager <em>in the world of flying</em></span></h2>
+        <p><span class="ru">Личный менеджер, закреплённый за вами. Знает ваши предпочтения и ведёт каждую поездку — от первого сообщения до посадки.</span><span class="en">A personal manager assigned to you. They know your preferences and look after every trip, from the first message to touchdown.</span></p>
+        <a class="btn" href="https://wa.me/971585866220" target="_blank" rel="noopener"><span class="ru">Написать менеджеру</span><span class="en">Message your manager</span></a>
+      </div>
+    </div>
+    <div class="why">
+      <div><span class="big">−50%</span><h3><span class="ru">Частные тарифы</span><span class="en">Private fares</span></h3><p><span class="ru">Обычно на 30–50% ниже официальной цены — в зависимости от рейса, даты и направления.</span><span class="en">Typically 30–50% below the airline’s price, depending on route, date and direction.</span></p></div>
+      <div><span class="big">1A</span><h3><span class="ru">Билет на ваше имя</span><span class="en">Ticket in your name</span></h3><p><span class="ru">Билет оформляется на ваше имя. Бронь видна в официальном приложении авиакомпании.</span><span class="en">Your ticket is issued in your name. The booking shows in the airline’s official app.</span></p></div>
+      <div><span class="big">60′</span><h3><span class="ru">Билет в течение часа</span><span class="en">Issued within the hour</span></h3><p><span class="ru">Бронируем от дня в день до месяца вперёд. Срочные вылеты — наша обычная работа.</span><span class="en">From same-day departures to a month ahead. Last-minute is routine for us.</span></p></div>
+      <div><span class="big">24/7</span><h3><span class="ru">Всегда на связи</span><span class="en">Always reachable</span></h3><p><span class="ru">Ответ в течение 5 минут. Менеджер рядом, если планы меняются в пути.</span><span class="en">A reply within five minutes, and a manager on hand if plans change mid-trip.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="fares" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <h2><span class="ru">Цены <em>на практике</em></span><span class="en">What it costs <em>in practice</em></span></h2>
+      <p><span class="ru">Реальные предложения нашим клиентам: официальная цена авиакомпании и наша — за тот же рейс и тот же класс.</span><span class="en">Real quotes to our clients: the airline’s published fare next to ours, for the same flight and the same cabin.</span></p>
+    </div>
+    <div class="fares-track" id="faresTrack" tabindex="0" aria-label="Fare examples"></div>
+    <div class="fares-nav">
+      <div class="dots" id="faresDots"></div>
+      <div class="arrows"><button type="button" id="faresPrev" aria-label="Previous">←</button><button type="button" id="faresNext" aria-label="Next">→</button></div>
+    </div>
+    <p class="fares-note"><span class="ru">Цена за одного пассажира в USD. Итог зависит от даты, рейса и наличия мест — точную цену назовём в течение 5 минут.</span><span class="en">Per passenger, in USD. The final price depends on date, flight and availability; we confirm the exact figure within five minutes.</span></p>
+  </div>
+</section>
+
+<section class="band" id="services" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <h2><span class="ru">Перелёт — <em>только начало</em></span><span class="en">The flight is <em>just the start</em></span></h2>
+      <p><span class="ru">Мы часть I&amp;G Private Lifestyle Office, поэтому берём на себя и всё, что вокруг поездки.</span><span class="en">We are part of I&amp;G Private Lifestyle Office, so we handle everything around the journey too.</span></p>
+    </div>
+    <div class="services">
+      <div class="svc"><span class="mono">F · J</span><h3><span class="ru">Бизнес и Первый</span><span class="en">Business &amp; First</span></h3><p><span class="ru">Любые авиакомпании и направления, без ограничений по паспорту.</span><span class="en">Any airline, any route, any passport.</span></p></div>
+      <div class="svc"><span class="mono">PVT</span><h3><span class="ru">Частные джеты</span><span class="en">Private jets</span></h3><p><span class="ru">Чартер под ваш маршрут, кейтеринг на борт от ресторанов Дубая.</span><span class="en">Charter on your schedule, with catering from Dubai’s restaurants.</span></p></div>
+      <div class="svc"><span class="mono">GRP</span><h3><span class="ru">Группы и делегации</span><span class="en">Groups &amp; delegations</span></h3><p><span class="ru">Перелёт, встреча, отель, переговоры и переводчик в одном запросе.</span><span class="en">Flights, arrival, hotel, meetings and interpreter in one request.</span></p></div>
+      <div class="svc"><span class="mono">MAAS</span><h3><span class="ru">Встреча и VIP-терминал</span><span class="en">Meet &amp; assist</span></h3><p><span class="ru">Сопровождение в аэропорту, быстрый проход и протокол.</span><span class="en">Airport escort, fast track and protocol.</span></p></div>
+      <div class="svc"><span class="mono">CAR</span><h3><span class="ru">Шофёр и трансфер</span><span class="en">Chauffeur</span></h3><p><span class="ru">Машина у трапа или у выхода — в ОАЭ, Европе, Африке и Латинской Америке.</span><span class="en">A car at the aircraft or the arrivals door, across the UAE, Europe, Africa and Latin America.</span></p></div>
+      <div class="svc"><span class="mono">HTL</span><h3><span class="ru">Отели</span><span class="en">Hotels</span></h3><p><span class="ru">Партнёрские тарифы: апгрейд, завтрак, поздний выезд.</span><span class="en">Partner rates with upgrade, breakfast and late check-out.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="request" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <h2><span class="ru">Ваш <em>маршрут</em></span><span class="en">Your <em>route</em></span></h2>
+      <p><span class="ru">Заполните посадочный — мы соберём из него сообщение и откроем WhatsApp. Ответим в течение 5 минут.</span><span class="en">Fill in the boarding pass and we’ll turn it into a WhatsApp message. We reply within five minutes.</span></p>
+    </div>
+    <form class="pass" id="passForm" novalidate>
+      <div class="main">
+        <div class="phead"><h3>Boarding request</h3><span class="mono">1A · I&amp;G Assistance</span></div>
+        <div class="fields">
+          <div class="field full"><label for="f-ref"><span class="ru">Кто вас рекомендовал (если есть)</span><span class="en">Referred by (if any)</span></label><input id="f-ref" autocomplete="off" data-ph-ru="Имя участника клуба или партнёра" data-ph-en="Club member or partner name" placeholder="Имя участника клуба или партнёра"></div>
+          <div class="field wide"><label for="f-from"><span class="ru">Откуда</span><span class="en">From</span></label><input id="f-from" autocomplete="off" data-ph-ru="Город или аэропорт" data-ph-en="City or airport" placeholder="Город или аэропорт"><button type="button" class="swap" id="swapBtn" aria-label="Swap From and To">⇄</button></div>
+          <div class="field wide"><label for="f-to"><span class="ru">Куда</span><span class="en">To</span></label><input id="f-to" autocomplete="off" data-ph-ru="Город или аэропорт" data-ph-en="City or airport" placeholder="Город или аэропорт"></div>
+          <div class="field datef" data-ph-ru="Выберите дату" data-ph-en="Select date"><label for="f-dep"><span class="ru">Вылет</span><span class="en">Departure</span></label><input id="f-dep" type="date"></div>
+          <div class="field datef" data-ph-ru="Не обязательно" data-ph-en="Optional"><label for="f-ret"><span class="ru">Обратно <span class="opt">(необязательно)</span></span><span class="en">Return <span class="opt">(optional)</span></span></label><input id="f-ret" type="date"></div>
+          <div class="field"><label for="f-cabin"><span class="ru">Класс</span><span class="en">Cabin</span></label>
+            <select id="f-cabin"><option value="Business">Business</option><option value="First">First</option></select></div>
+          <div class="field"><label for="f-pax"><span class="ru">Пассажиры</span><span class="en">Passengers</span></label><input id="f-pax" type="number" min="1" max="50" value="1" inputmode="numeric"></div>
+          <div class="field wide"><label for="f-name"><span class="ru">Ваше имя</span><span class="en">Your name</span></label><input id="f-name" autocomplete="name" data-ph-ru="Как к вам обращаться" data-ph-en="How should we address you" placeholder="Как к вам обращаться"></div>
+          <div class="field wide"><label for="f-note"><span class="ru">Пожелания</span><span class="en">Notes</span></label><input id="f-note" data-ph-ru="Авиакомпания, время, шофёр…" data-ph-en="Airline, timing, chauffeur…" placeholder="Авиакомпания, время, шофёр…"></div>
+        </div>
+        <div class="actions">
+          <a class="btn solid" id="waSend" href="https://wa.me/971585866220" target="_blank" rel="noopener"><span class="ru">Отправить в WhatsApp</span><span class="en">Send via WhatsApp</span></a>
+          <button class="btn" type="button" id="copyBtn"><span class="ru">Скопировать текст</span><span class="en">Copy text</span></button>
+          <span class="hint" id="hint" aria-live="polite"></span>
+        </div>
+      </div>
+      <aside class="stub" aria-label="Boarding pass preview">
+        <div class="codes"><span id="s-from">—</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13l8-1.5L14 3h2l-2 8.5 5-.9 2-2.6h1.5l-1 4 1 4H21l-2-2.6-5-.9 2 8.5h-2l-4-8.5L2 13z" fill="#1b140e" transform="rotate(0 12 12)"/></svg>
+          <span id="s-to">—</span></div>
+        <div class="row"><div><div class="k"><span class="ru">Дата</span><span class="en">Date</span></div><div class="v" id="s-date">—</div></div><div><div class="k"><span class="ru">Класс</span><span class="en">Cabin</span></div><div class="v" id="s-cabin">BUSINESS</div></div></div>
+        <div class="row"><div><div class="k">Pax</div><div class="v" id="s-pax">1</div></div><div><div class="k"><span class="ru">Место</span><span class="en">Seat</span></div><div class="v" id="s-seat">1A</div></div></div>
+        <div class="row wide"><div><div class="k"><span class="ru">Пассажир</span><span class="en">Passenger</span></div><div class="v" id="s-name">—</div></div><div><div class="k"><span class="ru">Рекомендация</span><span class="en">Referred by</span></div><div class="v" id="s-ref">—</div></div></div>
+        <div class="bars" aria-hidden="true"></div>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><h2><span class="ru">Частые вопросы</span><span class="en">Questions</span></h2><p></p></div>
+    <div class="faq">
+      <details><summary><span class="ru">Почему только по рекомендации?</span><span class="en">Why referral only?</span></summary><p><span class="ru">Частных тарифов немного. Мы работаем с небольшим кругом клиентов, чтобы каждому уделять внимание и сохранять цены. Если рекомендации нет — оставьте заявку, мы рассматриваем каждую.</span><span class="en">Private fares are limited. We keep a small circle of clients so everyone gets real attention and the prices hold. No referral? Send a request; we review every one.</span></p></details>
+      <details><summary><span class="ru">Как убедиться, что это не мошенничество?</span><span class="en">How do I know this isn’t a scam?</span></summary><p><span class="ru">Вы ничего не платите заранее. Сначала бронь появляется на ваше имя в официальном приложении авиакомпании — это можно проверить самостоятельно. И только после этого вы оплачиваете инвойс от компании I and G Assistance FZE (ОАЭ).</span><span class="en">You pay nothing upfront. The booking first appears in your name in the airline’s official app, which you can check yourself. Only then do you pay an invoice from I and G Assistance FZE (UAE).</span></p></details>
+      <details><summary><span class="ru">Это настоящий билет?</span><span class="en">Is it a real ticket?</span></summary><p><span class="ru">Да. Билет оформляет авиакомпания на имя пассажира, с номером брони. Его видно на сайте и в приложении авиакомпании в разделе Manage Booking.</span><span class="en">Yes. The airline issues it in the passenger’s name with a booking reference, and you can see it under Manage Booking on the airline’s site and app.</span></p></details>
+      <details><summary><span class="ru">Как быстро оформляется билет?</span><span class="en">How fast is the ticket issued?</span></summary><p><span class="ru">Обычно около часа, максимум несколько часов. Бронируем вылеты от дня в день до месяца вперёд.</span><span class="en">Usually about an hour, a few hours at most. We book from same-day departures up to a month ahead.</span></p></details>
+      <details><summary><span class="ru">Как проходит оплата?</span><span class="en">How do I pay?</span></summary><p><span class="ru">Любым удобным для вас способом — менеджер подскажет варианты. Вы получаете инвойс от I and G Assistance FZE и маршрутную квитанцию.</span><span class="en">Whichever way suits you; your manager will walk you through the options. You receive an invoice from I and G Assistance FZE with your e-ticket itinerary.</span></p></details>
+      <details><summary><span class="ru">Что входит в стоимость?</span><span class="en">What is included?</span></summary><p><span class="ru">Багаж, выбор места, доступ в лаунж и шофёр — по правилам тарифа выбранного класса.</span><span class="en">Baggage, seat selection, lounge access and chauffeur, as the cabin’s fare rules provide.</span></p></details>
+      <details><summary><span class="ru">Можно поменять дату?</span><span class="en">Can I change the date?</span></summary><p><span class="ru">Да, с доплатой. Напишите менеджеру — он подберёт новый вариант.</span><span class="en">Yes, for a fare difference. Message your manager and they will find the new option.</span></p></details>
+      <details><summary><span class="ru">Начисляются ли мили?</span><span class="en">Do I earn miles?</span></summary><p><span class="ru">Нет, по таким билетам мили не начисляются.</span><span class="en">No, these tickets do not earn miles.</span></p></details>
+      <details><summary><span class="ru">Есть ли ограничения по гражданству?</span><span class="en">Any passport restrictions?</span></summary><p><span class="ru">Нет. Нужен только паспорт пассажира.</span><span class="en">None. We only need the passenger’s passport.</span></p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact" style="padding-top:0">
+  <div class="wrap contact">
+    <p class="mono eyebrow"><span class="ru">Операционный офис — Дубай</span><span class="en">Operations — Dubai</span></p>
+    <h2><span class="ru">Куда <em>летим?</em></span><span class="en">Where <em>to?</em></span></h2>
+    <div class="online" role="status"><span class="ava"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9.6" r="3.4"/><path d="M5.6 20.2c.9-3.4 3.4-5.3 6.4-5.3s5.5 1.9 6.4 5.3"/><path d="M7.4 9.4a4.6 4.6 0 0 1 9.2 0"/><rect x="6.3" y="8.8" width="1.9" height="3.2" rx=".9"/><rect x="15.8" y="8.8" width="1.9" height="3.2" rx=".9"/><path d="M16.8 12.1c0 1.5-1.3 2.4-3 2.4h-1.1"/></svg><i></i></span><span class="ot"><b><span class="ru">Сейчас на связи</span><span class="en">Online now</span></b><small><span class="ru">Ответ за 5 минут</span><span class="en">Replies within 5 minutes</span></small></span></div>
+    <a class="btn solid" href="https://wa.me/971585866220" target="_blank" rel="noopener"><span class="ru">Написать в WhatsApp</span><span class="en">Message on WhatsApp</span></a>
+    <div class="reach">
+      <div><span class="mono">WhatsApp / Tel</span><span class="v">+971 58 586 6220</span></div>
+      <div><span class="mono">Email</span><span class="v">ing.business.assistance@gmail.com</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b style="font-family:var(--display);font-size:20px;font-weight:400;color:var(--ivory)">1A by I&amp;G Assistance</b><br><span class="ru">Сервис I&amp;G Private Lifestyle Office · по рекомендации</span><span class="en">An I&amp;G Private Lifestyle Office service · by referral</span></div>
+    <div>I and G Assistance FZE<br>SPC Free Zone, Sharjah, UAE</div>
+    <div class="mono">© 2026 1A by I&amp;G Assistance</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* ---------- language ---------- */
+  const body=document.body;
+  let lang='ru';
+  try{ lang=localStorage.getItem('fc-lang')||'ru'; }catch(e){}
+  function setLang(l){
+    lang=l; body.classList.toggle('lang-en',l==='en'); body.classList.toggle('lang-ru',l!=='en');
+    document.documentElement.lang=l;
+    document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+    document.querySelectorAll('[data-ph-ru]').forEach(i=>{ const v=i.dataset['ph'+(l==='en'?'En':'Ru')]; if(i.classList.contains('datef')) i.dataset.phtext=v; else i.placeholder=v; });
+    try{ localStorage.setItem('fc-lang',l); }catch(e){}
+    if(typeof relabel==='function') relabel(); if(typeof renderFares==='function'&&document.getElementById('faresTrack').children.length) renderFares(); updatePass(); requestAnimationFrame(()=>{layout();frame();});
+  }
+  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+
+  /* ---------- flight path ---------- */
+  const wrap=document.getElementById('flight'), svg=document.getElementById('route');
+  const pAhead=document.getElementById('ahead'), pTrail=document.getElementById('trail'), pGlow=document.getElementById('trailGlow');
+  const rTrail=document.getElementById('rTrail'), rAhead=document.getElementById('rAhead');
+  const plane=document.getElementById('plane'), runway=document.getElementById('runway');
+  const steps=[...document.querySelectorAll('.step')], landing=document.getElementById('landing');
+  const header=document.getElementById('top');
+  let pts=[], top=0, H=0, startY=0, endY=0, stepYs=[], pw=170, ph=187;
+
+  function xAt(y){
+    if(!pts.length) return 0;
+    if(y<=pts[0].y) return pts[0].x;
+    for(let i=0;i<pts.length-1;i++){
+      const a=pts[i], b=pts[i+1];
+      if(y<=b.y){ const u=(y-a.y)/Math.max(1,(b.y-a.y)); return a.x+(b.x-a.x)*(1-Math.cos(Math.PI*u))/2; }
+    }
+    return pts[pts.length-1].x;
+  }
+  function layout(){
+    const W=wrap.clientWidth; H=wrap.offsetHeight;
+    const mobile=W<760;
+    pw=plane.offsetWidth; ph=plane.offsetHeight;
+    svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.style.height=H+'px';
+    top=wrap.getBoundingClientRect().top+scrollY;
+    const mid=el=>{const r=el.getBoundingClientRect();return r.top+scrollY-top+r.height/2;};
+    const cx=W/2, A=Math.min(W*0.25,300), lane=34+ (parseFloat(getComputedStyle(document.querySelector('#steps')).paddingLeft)||16);
+    startY=mid(runway);
+    stepYs=steps.map(s=>mid(s.querySelector('.card')));
+    const lr=landing.getBoundingClientRect(); endY=lr.top+scrollY-top+lr.height-40;
+    pts=[{x:cx,y:startY}];
+    stepYs.forEach((y,i)=>pts.push({x: mobile? lane : cx+(i%2===0?A:-A), y}));
+    pts.push({x: mobile? lane : cx, y:endY});
+    let d=`M${xAt(startY).toFixed(1)},${startY.toFixed(1)}`;
+    for(let y=startY+6;y<=endY;y+=6) d+=`L${xAt(y).toFixed(1)},${y.toFixed(1)}`;
+    pAhead.setAttribute('d',d); pTrail.setAttribute('d',d); pGlow.setAttribute('d',d);
+  }
+  let ticking=false;
+  function frame(){
+    ticking=false;
+    const vh=innerHeight;
+    let y=scrollY+vh*0.5-top;
+    y=Math.max(startY,Math.min(endY,y));
+    const x=xAt(y);
+    const dx=xAt(y+3)-xAt(y-3);
+    const ang=Math.atan2(-dx,6)*180/Math.PI;
+    const bank=1-Math.min(.22,Math.abs(dx/6)*.18);
+    const t=(y-startY)/Math.max(1,endY-startY);
+    const scale=t>.94? 1-(t-.94)*2.2 : 1;          /* slight descent before landing */
+    plane.style.transform=`translate3d(${x-pw/2}px,${y-ph/2}px,0) rotate(${ang.toFixed(2)}deg) scale(${(bank*scale).toFixed(3)},${scale.toFixed(3)})`;
+    rTrail.setAttribute('y',startY-20); rTrail.setAttribute('height',Math.max(0,y-ph*0.35-startY+20));
+    rAhead.setAttribute('y',y+ph*0.5); rAhead.setAttribute('height',Math.max(0,H-y));
+    steps.forEach((s,i)=>s.classList.toggle('on',y>=stepYs[i]-140));
+    header.classList.toggle('solid',scrollY>40);
+  }
+  function onScroll(){ if(!ticking){ticking=true;requestAnimationFrame(frame);} }
+  addEventListener('scroll',onScroll,{passive:true});
+  addEventListener('resize',()=>{layout();frame();});
+  if('ResizeObserver' in window) new ResizeObserver(()=>{layout();frame();}).observe(wrap);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(()=>{layout();frame();});
+
+  /* ---------- boarding pass / WhatsApp ---------- */
+  const $=id=>document.getElementById(id);
+  const code=v=>{ v=(v||'').trim(); if(!v) return '—'; const m=v.match(/\/\s*([A-Za-z]{3})\b/)||v.match(/^([A-Za-z]{3})$/); return (m?m[1]:v.slice(0,3)).toUpperCase(); };
+  const fmt=v=>{ if(!v) return '—'; const d=new Date(v+'T00:00:00'); return d.toLocaleDateString(lang==='en'?'en-GB':'ru-RU',{day:'2-digit',month:'short'}).toUpperCase().replace('.',''); };
+  function message(){
+    const f=$('f-from').value.trim(), t=$('f-to').value.trim(), dep=$('f-dep').value, ret=$('f-ret').value,
+          cab=$('f-cabin').value, pax=$('f-pax').value||'1', name=$('f-name').value.trim(), note=$('f-note').value.trim(), ref=$('f-ref').value.trim();
+    if(lang==='en'){
+      return ['Hello! Flight request via 1A:',
+        `Route: ${f||'—'} → ${t||'—'}`,`Departure: ${dep||'—'}`+(ret?`\nReturn: ${ret}`:''),
+        `Cabin: ${cab}`,`Passengers: ${pax}`, name?`Name: ${name}`:'', note?`Notes: ${note}`:'', ref?`Referred by: ${ref}`:'No referral, I would like to request an invitation to the club.'].filter(Boolean).join('\n');
+    }
+    return ['Здравствуйте! Запрос на перелёт через 1A:',
+      `Маршрут: ${f||'—'} → ${t||'—'}`,`Вылет: ${dep||'—'}`+(ret?`\nОбратно: ${ret}`:''),
+      `Класс: ${cab}`,`Пассажиры: ${pax}`, name?`Имя: ${name}`:'', note?`Пожелания: ${note}`:'', ref?`Рекомендация: ${ref}`:'Рекомендации нет, прошу приглашение в клуб.'].filter(Boolean).join('\n');
+  }
+  function updatePass(){
+    $('s-from').textContent=$('f-from').dataset.code||code($('f-from').value);
+    $('s-to').textContent=$('f-to').dataset.code||code($('f-to').value);
+    const dep=fmt($('f-dep').value), ret=$('f-ret').value? ' / '+fmt($('f-ret').value):'';
+    $('s-date').textContent=dep+ret;
+    $('s-cabin').textContent=$('f-cabin').value.toUpperCase();
+    $('s-seat').textContent='1A';
+    $('s-pax').textContent=$('f-pax').value||'1';
+    $('s-name').textContent=($('f-name').value.trim()||'—').toUpperCase();
+    $('s-ref').textContent=($('f-ref').value.trim()||'—').toUpperCase();
+    $('waSend').href='https://wa.me/971585866220?text='+encodeURIComponent(message());
+  }
+  const syncDates=()=>document.querySelectorAll('.field.datef').forEach(f=>f.classList.toggle('empty',!f.querySelector('input').value));
+  document.getElementById('passForm').addEventListener('input',()=>{syncDates();updatePass();});
+  document.getElementById('passForm').addEventListener('change',syncDates);
+  syncDates();
+  document.getElementById('passForm').addEventListener('submit',e=>e.preventDefault());
+  $('copyBtn').addEventListener('click',()=>{
+    const txt=message(), hint=$('hint');
+    const ok=()=>hint.textContent= lang==='en'?'Copied. Paste it into WhatsApp or email.':'Скопировано. Вставьте в WhatsApp или письмо.';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(ok,()=>{hint.textContent=txt;});
+    } else hint.textContent=txt;
+  });
+
+  /* ---------- airport autocomplete ---------- */
+  const CTRY={RU:['Russia','Россия'],AE:['UAE','ОАЭ'],QA:['Qatar','Катар'],BH:['Bahrain','Бахрейн'],KW:['Kuwait','Кувейт'],OM:['Oman','Оман'],SA:['Saudi Arabia','Саудовская Аравия'],JO:['Jordan','Иордания'],LB:['Lebanon','Ливан'],IL:['Israel','Израиль'],EG:['Egypt','Египет'],TR:['Türkiye','Турция'],KZ:['Kazakhstan','Казахстан'],UZ:['Uzbekistan','Узбекистан'],AM:['Armenia','Армения'],GE:['Georgia','Грузия'],AZ:['Azerbaijan','Азербайджан'],BY:['Belarus','Беларусь'],KG:['Kyrgyzstan','Киргизия'],TJ:['Tajikistan','Таджикистан'],GB:['United Kingdom','Великобритания'],FR:['France','Франция'],CH:['Switzerland','Швейцария'],DE:['Germany','Германия'],AT:['Austria','Австрия'],NL:['Netherlands','Нидерланды'],BE:['Belgium','Бельгия'],ES:['Spain','Испания'],PT:['Portugal','Португалия'],IT:['Italy','Италия'],GR:['Greece','Греция'],CY:['Cyprus','Кипр'],MT:['Malta','Мальта'],ME:['Montenegro','Черногория'],RS:['Serbia','Сербия'],HR:['Croatia','Хорватия'],CZ:['Czechia','Чехия'],HU:['Hungary','Венгрия'],PL:['Poland','Польша'],DK:['Denmark','Дания'],SE:['Sweden','Швеция'],NO:['Norway','Норвегия'],FI:['Finland','Финляндия'],IE:['Ireland','Ирландия'],LV:['Latvia','Латвия'],EE:['Estonia','Эстония'],LT:['Lithuania','Литва'],TH:['Thailand','Таиланд'],SG:['Singapore','Сингапур'],MY:['Malaysia','Малайзия'],HK:['Hong Kong','Гонконг'],JP:['Japan','Япония'],KR:['South Korea','Южная Корея'],CN:['China','Китай'],TW:['Taiwan','Тайвань'],PH:['Philippines','Филиппины'],ID:['Indonesia','Индонезия'],MV:['Maldives','Мальдивы'],LK:['Sri Lanka','Шри-Ланка'],IN:['India','Индия'],VN:['Vietnam','Вьетнам'],SC:['Seychelles','Сейшелы'],MU:['Mauritius','Маврикий'],KE:['Kenya','Кения'],TZ:['Tanzania','Танзания'],UG:['Uganda','Уганда'],RW:['Rwanda','Руанда'],ET:['Ethiopia','Эфиопия'],ZA:['South Africa','ЮАР'],MA:['Morocco','Марокко'],NG:['Nigeria','Нигерия'],GH:['Ghana','Гана'],US:['USA','США'],CA:['Canada','Канада'],MX:['Mexico','Мексика'],DO:['Dominican Republic','Доминикана'],CU:['Cuba','Куба'],BL:['St Barthélemy','Сен-Бартелеми'],BR:['Brazil','Бразилия'],AR:['Argentina','Аргентина'],CL:['Chile','Чили'],PE:['Peru','Перу'],CO:['Colombia','Колумбия'],PA:['Panama','Панама'],AU:['Australia','Австралия'],NZ:['New Zealand','Новая Зеландия'],PF:['French Polynesia','Французская Полинезия']};
+  /* code|city group|city EN|city RU|airport EN|airport RU|country */
+  const RAW=`DXB||Dubai|Дубай|Dubai International|Дубай Интернешнл|AE
+DWC||Dubai|Дубай|Al Maktoum|Аль-Мактум|AE
+AUH||Abu Dhabi|Абу-Даби|Zayed International|Заид|AE
+SHJ||Sharjah|Шарджа|Sharjah|Шарджа|AE
+RKT||Ras Al Khaimah|Рас-эль-Хайма|Ras Al Khaimah|Рас-эль-Хайма|AE
+SVO|MOW|Moscow|Москва|Sheremetyevo|Шереметьево|RU
+DME|MOW|Moscow|Москва|Domodedovo|Домодедово|RU
+VKO|MOW|Moscow|Москва|Vnukovo|Внуково|RU
+ZIA|MOW|Moscow|Москва|Zhukovsky|Жуковский|RU
+LED||Saint Petersburg|Санкт-Петербург|Pulkovo|Пулково|RU
+AER||Sochi|Сочи|Sochi (Adler)|Сочи (Адлер)|RU
+KZN||Kazan|Казань|Kazan|Казань|RU
+SVX||Yekaterinburg|Екатеринбург|Koltsovo|Кольцово|RU
+OVB||Novosibirsk|Новосибирск|Tolmachevo|Толмачёво|RU
+KGD||Kaliningrad|Калининград|Khrabrovo|Храброво|RU
+MRV||Mineralnye Vody|Минеральные Воды|Mineralnye Vody|Минеральные Воды|RU
+GOJ||Nizhny Novgorod|Нижний Новгород|Strigino|Стригино|RU
+KUF||Samara|Самара|Kurumoch|Курумоч|RU
+ROV||Rostov-on-Don|Ростов-на-Дону|Platov|Платов|RU
+UFA||Ufa|Уфа|Ufa|Уфа|RU
+PEE||Perm|Пермь|Bolshoye Savino|Большое Савино|RU
+TJM||Tyumen|Тюмень|Roshchino|Рощино|RU
+KJA||Krasnoyarsk|Красноярск|Yemelyanovo|Емельяново|RU
+IKT||Irkutsk|Иркутск|Irkutsk|Иркутск|RU
+VVO||Vladivostok|Владивосток|Knevichi|Кневичи|RU
+MMK||Murmansk|Мурманск|Murmansk|Мурманск|RU
+GRV||Grozny|Грозный|Grozny|Грозный|RU
+MCX||Makhachkala|Махачкала|Uytash|Уйташ|RU
+DOH||Doha|Доха|Hamad International|Хамад|QA
+BAH||Manama|Манама|Bahrain International|Бахрейн|BH
+KWI||Kuwait City|Эль-Кувейт|Kuwait International|Кувейт|KW
+MCT||Muscat|Маскат|Muscat International|Маскат|OM
+RUH||Riyadh|Эр-Рияд|King Khalid|Король Халид|SA
+JED||Jeddah|Джидда|King Abdulaziz|Король Абдулазиз|SA
+DMM||Dammam|Даммам|King Fahd|Король Фахд|SA
+MED||Medina|Медина|Prince Mohammad bin Abdulaziz|Принц Мухаммед|SA
+ULH||AlUla|Эль-Ула|AlUla International|Эль-Ула|SA
+AMM||Amman|Амман|Queen Alia|Королева Алия|JO
+BEY||Beirut|Бейрут|Rafic Hariri|Рафик Харири|LB
+TLV||Tel Aviv|Тель-Авив|Ben Gurion|Бен-Гурион|IL
+CAI||Cairo|Каир|Cairo International|Каир|EG
+HRG||Hurghada|Хургада|Hurghada|Хургада|EG
+SSH||Sharm El Sheikh|Шарм-эль-Шейх|Sharm El Sheikh|Шарм-эль-Шейх|EG
+IST||Istanbul|Стамбул|Istanbul Airport|Новый аэропорт Стамбула|TR
+SAW||Istanbul|Стамбул|Sabiha Gökçen|Сабиха Гёкчен|TR
+AYT||Antalya|Анталья|Antalya|Анталья|TR
+BJV||Bodrum|Бодрум|Milas-Bodrum|Милас-Бодрум|TR
+DLM||Dalaman|Даламан|Dalaman|Даламан|TR
+ESB||Ankara|Анкара|Esenboğa|Эсенбога|TR
+ALA||Almaty|Алматы|Almaty|Алматы|KZ
+NQZ||Astana|Астана|Nursultan Nazarbayev|Нурсултан Назарбаев|KZ
+TAS||Tashkent|Ташкент|Islam Karimov|Ислам Каримов|UZ
+SKD||Samarkand|Самарканд|Samarkand|Самарканд|UZ
+EVN||Yerevan|Ереван|Zvartnots|Звартноц|AM
+TBS||Tbilisi|Тбилиси|Shota Rustaveli|Шота Руставели|GE
+BUS||Batumi|Батуми|Batumi|Батуми|GE
+GYD||Baku|Баку|Heydar Aliyev|Гейдар Алиев|AZ
+MSQ||Minsk|Минск|Minsk National|Минск|BY
+FRU||Bishkek|Бишкек|Manas|Манас|KG
+DYU||Dushanbe|Душанбе|Dushanbe|Душанбе|TJ
+LHR|LON|London|Лондон|Heathrow|Хитроу|GB
+LGW|LON|London|Лондон|Gatwick|Гатвик|GB
+LCY|LON|London|Лондон|London City|Лондон-Сити|GB
+STN|LON|London|Лондон|Stansted|Станстед|GB
+LTN|LON|London|Лондон|Luton|Лутон|GB
+FAB||Farnborough|Фарнборо|Farnborough (private)|Фарнборо (бизнес-авиация)|GB
+EDI||Edinburgh|Эдинбург|Edinburgh|Эдинбург|GB
+CDG|PAR|Paris|Париж|Charles de Gaulle|Шарль-де-Голль|FR
+ORY|PAR|Paris|Париж|Orly|Орли|FR
+LBG|PAR|Paris|Париж|Le Bourget (private)|Ле Бурже (бизнес-авиация)|FR
+NCE||Nice|Ницца|Côte d'Azur|Лазурный Берег|FR
+CEQ||Cannes|Канны|Cannes-Mandelieu (private)|Канны-Мандельё (бизнес-авиация)|FR
+MRS||Marseille|Марсель|Marseille Provence|Марсель Прованс|FR
+CVF||Courchevel|Куршевель|Courchevel Altiport|Альтипорт Куршевель|FR
+GVA||Geneva|Женева|Geneva|Женева|CH
+ZRH||Zurich|Цюрих|Zurich|Цюрих|CH
+SIR||Sion|Сьон|Sion|Сьон|CH
+FRA||Frankfurt|Франкфурт|Frankfurt|Франкфурт|DE
+MUC||Munich|Мюнхен|Munich|Мюнхен|DE
+BER||Berlin|Берлин|Brandenburg|Бранденбург|DE
+DUS||Düsseldorf|Дюссельдорф|Düsseldorf|Дюссельдорф|DE
+HAM||Hamburg|Гамбург|Hamburg|Гамбург|DE
+VIE||Vienna|Вена|Vienna International|Швехат|AT
+SZG||Salzburg|Зальцбург|Salzburg|Зальцбург|AT
+AMS||Amsterdam|Амстердам|Schiphol|Схипхол|NL
+BRU||Brussels|Брюссель|Brussels|Брюссель|BE
+MAD||Madrid|Мадрид|Barajas|Барахас|ES
+BCN||Barcelona|Барселона|El Prat|Эль-Прат|ES
+AGP||Malaga|Малага|Málaga-Costa del Sol|Малага|ES
+PMI||Palma de Mallorca|Пальма-де-Майорка|Palma de Mallorca|Пальма-де-Майорка|ES
+IBZ||Ibiza|Ибица|Ibiza|Ибица|ES
+LIS||Lisbon|Лиссабон|Humberto Delgado|Умберту Делгаду|PT
+OPO||Porto|Порту|Francisco Sá Carneiro|Франсишку Са Карнейру|PT
+FAO||Faro|Фару|Faro|Фару|PT
+FCO|ROM|Rome|Рим|Fiumicino|Фьюмичино|IT
+CIA|ROM|Rome|Рим|Ciampino|Чампино|IT
+MXP|MIL|Milan|Милан|Malpensa|Мальпенса|IT
+LIN|MIL|Milan|Милан|Linate|Линате|IT
+BGY|MIL|Milan|Милан|Bergamo|Бергамо|IT
+VCE||Venice|Венеция|Marco Polo|Марко Поло|IT
+FLR||Florence|Флоренция|Peretola|Перетола|IT
+NAP||Naples|Неаполь|Capodichino|Каподикино|IT
+OLB||Olbia|Ольбия|Costa Smeralda|Коста-Смеральда|IT
+CTA||Catania|Катания|Fontanarossa|Фонтанаросса|IT
+ATH||Athens|Афины|Eleftherios Venizelos|Элефтериос Венизелос|GR
+JMK||Mykonos|Миконос|Mykonos|Миконос|GR
+JTR||Santorini|Санторини|Santorini|Санторини|GR
+HER||Heraklion|Ираклион|Nikos Kazantzakis|Никос Казандзакис|GR
+LCA||Larnaca|Ларнака|Larnaca|Ларнака|CY
+PFO||Paphos|Пафос|Paphos|Пафос|CY
+MLA||Malta|Мальта|Malta International|Мальта|MT
+TIV||Tivat|Тиват|Tivat|Тиват|ME
+TGD||Podgorica|Подгорица|Podgorica|Подгорица|ME
+BEG||Belgrade|Белград|Nikola Tesla|Никола Тесла|RS
+DBV||Dubrovnik|Дубровник|Dubrovnik|Дубровник|HR
+SPU||Split|Сплит|Split|Сплит|HR
+PRG||Prague|Прага|Václav Havel|Вацлав Гавел|CZ
+BUD||Budapest|Будапешт|Ferenc Liszt|Ференц Лист|HU
+WAW||Warsaw|Варшава|Chopin|Шопен|PL
+CPH||Copenhagen|Копенгаген|Kastrup|Каструп|DK
+ARN||Stockholm|Стокгольм|Arlanda|Арланда|SE
+OSL||Oslo|Осло|Gardermoen|Гардермуэн|NO
+HEL||Helsinki|Хельсинки|Helsinki-Vantaa|Хельсинки-Вантаа|FI
+DUB||Dublin|Дублин|Dublin|Дублин|IE
+RIX||Riga|Рига|Riga|Рига|LV
+TLL||Tallinn|Таллин|Lennart Meri|Леннарт Мери|EE
+VNO||Vilnius|Вильнюс|Vilnius|Вильнюс|LT
+BKK||Bangkok|Бангкок|Suvarnabhumi|Суварнабхуми|TH
+DMK||Bangkok|Бангкок|Don Mueang|Дон Муанг|TH
+HKT||Phuket|Пхукет|Phuket|Пхукет|TH
+USM||Koh Samui|Самуи|Samui|Самуи|TH
+SIN||Singapore|Сингапур|Changi|Чанги|SG
+KUL||Kuala Lumpur|Куала-Лумпур|KLIA|Куала-Лумпур|MY
+HKG||Hong Kong|Гонконг|Hong Kong International|Чхеклапкок|HK
+HND|TYO|Tokyo|Токио|Haneda|Ханеда|JP
+NRT|TYO|Tokyo|Токио|Narita|Нарита|JP
+KIX||Osaka|Осака|Kansai|Кансай|JP
+ICN||Seoul|Сеул|Incheon|Инчхон|KR
+PEK|BJS|Beijing|Пекин|Capital|Столичный|CN
+PKX|BJS|Beijing|Пекин|Daxing|Дасин|CN
+PVG||Shanghai|Шанхай|Pudong|Пудун|CN
+SHA||Shanghai|Шанхай|Hongqiao|Хунцяо|CN
+CAN||Guangzhou|Гуанчжоу|Baiyun|Байюнь|CN
+SZX||Shenzhen|Шэньчжэнь|Bao'an|Баоань|CN
+SYX||Sanya|Санья|Phoenix|Феникс|CN
+TPE||Taipei|Тайбэй|Taoyuan|Таоюань|TW
+MNL||Manila|Манила|Ninoy Aquino|Ниной Акино|PH
+DPS||Bali|Бали|Ngurah Rai (Denpasar)|Нгурах-Рай (Денпасар)|ID
+CGK||Jakarta|Джакарта|Soekarno-Hatta|Сукарно-Хатта|ID
+MLE||Malé|Мале|Velana|Велана|MV
+CMB||Colombo|Коломбо|Bandaranaike|Бандаранаике|LK
+DEL||Delhi|Дели|Indira Gandhi|Индира Ганди|IN
+BOM||Mumbai|Мумбаи|Chhatrapati Shivaji|Чхатрапати Шиваджи|IN
+GOX||Goa|Гоа|Manohar (Mopa)|Манохар (Мопа)|IN
+GOI||Goa|Гоа|Dabolim|Даболим|IN
+SGN||Ho Chi Minh City|Хошимин|Tan Son Nhat|Таншоннят|VN
+HAN||Hanoi|Ханой|Noi Bai|Нойбай|VN
+CXR||Nha Trang|Нячанг|Cam Ranh|Камрань|VN
+PQC||Phu Quoc|Фукуок|Phu Quoc|Фукуок|VN
+SEZ||Mahé|Маэ|Seychelles International|Сейшелы|SC
+MRU||Mauritius|Маврикий|Sir Seewoosagur Ramgoolam|Рамгулам|MU
+NBO||Nairobi|Найроби|Jomo Kenyatta|Джомо Кеньятта|KE
+MBA||Mombasa|Момбаса|Moi|Мои|KE
+ZNZ||Zanzibar|Занзибар|Abeid Amani Karume|Абейд Амани Каруме|TZ
+DAR||Dar es Salaam|Дар-эс-Салам|Julius Nyerere|Джулиус Ньерере|TZ
+JRO||Kilimanjaro|Килиманджаро|Kilimanjaro|Килиманджаро|TZ
+EBB||Entebbe|Энтеббе|Entebbe|Энтеббе|UG
+KGL||Kigali|Кигали|Kigali|Кигали|RW
+ADD||Addis Ababa|Аддис-Абеба|Bole|Боле|ET
+JNB||Johannesburg|Йоханнесбург|O. R. Tambo|Тамбо|ZA
+CPT||Cape Town|Кейптаун|Cape Town|Кейптаун|ZA
+RAK||Marrakech|Марракеш|Menara|Менара|MA
+CMN||Casablanca|Касабланка|Mohammed V|Мухаммед V|MA
+LOS||Lagos|Лагос|Murtala Muhammed|Муртала Мухаммед|NG
+ACC||Accra|Аккра|Kotoka|Котока|GH
+JFK|NYC|New York|Нью-Йорк|John F. Kennedy|Джон Кеннеди|US
+EWR|NYC|New York|Нью-Йорк|Newark|Ньюарк|US
+LGA|NYC|New York|Нью-Йорк|LaGuardia|Ла-Гуардия|US
+TEB|NYC|New York|Нью-Йорк|Teterboro (private)|Тетерборо (бизнес-авиация)|US
+MIA||Miami|Майами|Miami International|Майами|US
+FLL||Fort Lauderdale|Форт-Лодердейл|Fort Lauderdale|Форт-Лодердейл|US
+LAX||Los Angeles|Лос-Анджелес|Los Angeles International|Лос-Анджелес|US
+SFO||San Francisco|Сан-Франциско|San Francisco International|Сан-Франциско|US
+LAS||Las Vegas|Лас-Вегас|Harry Reid|Гарри Рид|US
+ORD||Chicago|Чикаго|O'Hare|О'Хара|US
+BOS||Boston|Бостон|Logan|Логан|US
+IAD||Washington|Вашингтон|Dulles|Даллес|US
+DFW||Dallas|Даллас|Dallas/Fort Worth|Даллас/Форт-Уэрт|US
+IAH||Houston|Хьюстон|George Bush|Джордж Буш|US
+YYZ||Toronto|Торонто|Pearson|Пирсон|CA
+YUL||Montreal|Монреаль|Trudeau|Трюдо|CA
+YVR||Vancouver|Ванкувер|Vancouver International|Ванкувер|CA
+MEX||Mexico City|Мехико|Benito Juárez|Бенито Хуарес|MX
+CUN||Cancún|Канкун|Cancún|Канкун|MX
+SJD||Los Cabos|Лос-Кабос|Los Cabos|Лос-Кабос|MX
+PUJ||Punta Cana|Пунта-Кана|Punta Cana|Пунта-Кана|DO
+HAV||Havana|Гавана|José Martí|Хосе Марти|CU
+VRA||Varadero|Варадеро|Juan Gualberto Gómez|Хуан Гуальберто Гомес|CU
+SBH||St Barth|Сен-Бартелеми|Rémy de Haenen|Реми де Энен|BL
+GRU||São Paulo|Сан-Паулу|Guarulhos|Гуарульюс|BR
+GIG||Rio de Janeiro|Рио-де-Жанейро|Galeão|Галеан|BR
+EZE||Buenos Aires|Буэнос-Айрес|Ezeiza|Эсейса|AR
+AEP||Buenos Aires|Буэнос-Айрес|Aeroparque|Аэропарк|AR
+SCL||Santiago|Сантьяго|Arturo Merino Benítez|Артуро Мерино Бенитес|CL
+LIM||Lima|Лима|Jorge Chávez|Хорхе Чавес|PE
+BOG||Bogotá|Богота|El Dorado|Эль-Дорадо|CO
+PTY||Panama City|Панама|Tocumen|Токумен|PA
+SYD||Sydney|Сидней|Kingsford Smith|Кингсфорд Смит|AU
+MEL||Melbourne|Мельбурн|Tullamarine|Талламарин|AU
+AKL||Auckland|Окленд|Auckland|Окленд|NZ
+PPT||Tahiti|Таити|Faa'a (Papeete)|Фааа (Папеэте)|PF`;
+  const GROUPS={MOW:1,LON:1,PAR:1,ROM:1,MIL:1,TYO:1,BJS:1,NYC:1};
+  const norm=s=>(s||'').toLowerCase().replace(/ё/g,'е').normalize('NFD').replace(/[̀-ͯ]/g,'');
+  const AIRPORTS=[]; const seenGroup={};
+  RAW.split('\n').forEach((line,i)=>{
+    const [code,grp,cEn,cRu,aEn,aRu,cc]=line.split('|');
+    if(grp&&GROUPS[grp]&&!seenGroup[grp]){
+      seenGroup[grp]=1;
+      AIRPORTS.push({code:grp,group:true,cEn,cRu,aEn:'All airports',aRu:'Все аэропорты',cc,ord:AIRPORTS.length});
+    }
+    AIRPORTS.push({code,cEn,cRu,aEn,aRu,cc,ord:AIRPORTS.length,grp});
+  });
+  AIRPORTS.forEach(a=>{ a.key=[a.code,a.cEn,a.cRu,a.aEn,a.aRu].map(norm); a.ctry=(CTRY[a.cc]||['','']).map(norm); });
+  const POPULAR=['DXB','MOW','LON','PAR','NCE','GVA','IST','DOH','MLE','BKK','NYC','DPS'];
+  const city=a=>lang==='en'?a.cEn:a.cRu, apt=a=>lang==='en'?a.aEn:a.aRu, ctry=a=>(CTRY[a.cc]||['',''])[lang==='en'?0:1];
+  const label=a=>`${city(a)} · ${apt(a)} (${a.code})`;
+  function score(a,q){
+    const [code,cEn,cRu,aEn,aRu]=a.key; let s=0;
+    if(q.length===3&&code===q) s=100;
+    else if(cEn.startsWith(q)||cRu.startsWith(q)) s=80;
+    else if(aEn.startsWith(q)||aRu.startsWith(q)) s=70;
+    else if([cEn,cRu,aEn,aRu].some(t=>t.split(/[\s\-(]+/).some(w=>w.startsWith(q)))) s=60;
+    else if(code.startsWith(q)) s=55;
+    else if([cEn,cRu,aEn,aRu].some(t=>t.includes(q))) s=40;
+    else if(a.ctry.some(t=>t.startsWith(q))) s=30;
+    if(s&&a.group) s+=5;
+    return s;
+  }
+  function search(q){
+    q=norm(q.trim());
+    if(!q) return POPULAR.map(c=>AIRPORTS.find(a=>a.code===c)).filter(Boolean);
+    return AIRPORTS.map(a=>[score(a,q),a]).filter(x=>x[0]).sort((x,y)=>y[0]-x[0]||x[1].ord-y[1].ord).slice(0,8).map(x=>x[1]);
+  }
+  const byCode=c=>AIRPORTS.find(a=>a.code===c);
+  function attachAC(input){
+    const list=document.createElement('ul'); list.className='ac'; list.id=input.id+'-list'; list.setAttribute('role','listbox'); list.hidden=true;
+    input.parentNode.appendChild(list);
+    input.setAttribute('role','combobox'); input.setAttribute('aria-autocomplete','list'); input.setAttribute('aria-controls',list.id); input.setAttribute('aria-expanded','false');
+    let items=[], active=-1;
+    function render(){
+      items=search(input.dataset.code? '' : input.value);
+      if(input.dataset.code&&input.value) items=search('');
+      active=items.length?0:-1;
+      const empty=!input.value.trim()||input.dataset.code;
+      list.innerHTML=(empty?`<li class="ac-head" role="presentation">${lang==='en'?'Popular':'Популярные направления'}</li>`:'')+
+        (items.length? items.map((a,i)=>`<li role="option" id="${input.id}-o${i}" data-i="${i}" class="${a.group?'grp':''}" aria-selected="${i===active}"><span class="c">${a.code}</span><span class="t">${city(a)}<span class="s">${apt(a)} · ${ctry(a)}</span></span></li>`).join('')
+        : `<li class="ac-empty" role="presentation">${lang==='en'?'No match. Type the city as you like — we will understand.':'Не нашли — просто впишите город, мы поймём.'}</li>`);
+      open(true); mark();
+    }
+    function mark(){
+      list.querySelectorAll('[role=option]').forEach((li,i)=>li.setAttribute('aria-selected',i===active));
+      const cur=list.querySelector(`#${input.id}-o${active}`);
+      input.setAttribute('aria-activedescendant',cur?cur.id:'');
+      if(cur) cur.scrollIntoView({block:'nearest'});
+    }
+    function open(v){ list.hidden=!v; input.setAttribute('aria-expanded',v); }
+    function pick(a){ input.value=label(a); input.dataset.code=a.code; open(false); updatePass(); }
+    input.addEventListener('focus',render);
+    input.addEventListener('input',()=>{ delete input.dataset.code; render(); });
+    input.addEventListener('keydown',e=>{
+      if(list.hidden&&(e.key==='ArrowDown')){ render(); e.preventDefault(); return; }
+      if(e.key==='ArrowDown'){ active=Math.min(items.length-1,active+1); mark(); e.preventDefault(); }
+      else if(e.key==='ArrowUp'){ active=Math.max(0,active-1); mark(); e.preventDefault(); }
+      else if(e.key==='Enter'){ if(!list.hidden&&items[active]){ pick(items[active]); e.preventDefault(); } }
+      else if(e.key==='Escape'){ open(false); }
+      else if(e.key==='Tab'){ if(!list.hidden&&items[active]&&input.value.trim()&&!input.dataset.code) pick(items[active]); open(false); }
+    });
+    input.addEventListener('blur',()=>setTimeout(()=>open(false),120));
+    list.addEventListener('mousedown',e=>e.preventDefault());
+    list.addEventListener('click',e=>{ const li=e.target.closest('[role=option]'); if(li) pick(items[+li.dataset.i]); });
+  }
+  function relabel(){ ['f-from','f-to'].forEach(id=>{ const el=$(id); const a=el.dataset.code&&byCode(el.dataset.code); if(a) el.value=label(a); }); }
+  attachAC($('f-from')); attachAC($('f-to'));
+  $('swapBtn').addEventListener('click',()=>{
+    const f=$('f-from'), t=$('f-to'); [f.value,t.value]=[t.value,f.value];
+    const fc=f.dataset.code, tc=t.dataset.code;
+    if(tc) f.dataset.code=tc; else delete f.dataset.code;
+    if(fc) t.dataset.code=fc; else delete t.dataset.code;
+    updatePass();
+  });
+
+  /* ---------- fares carousel ---------- */
+  /* edit prices here: official = airline's published fare, ours = our price (USD, per passenger) */
+  const FARES=[
+    {from:'DXB',to:'MOW',cabin:'First',air:'',official:6686,ours:4000,city:'moscow'},
+    {from:'MOW',to:'AUH',cabin:'Business',air:'',official:2800,ours:1300,city:'abudhabi'},
+    {from:'DXB',to:'LGW',cabin:'First',air:'',official:8151,ours:4076,city:'london'},
+    {from:'DXB',to:'BCN',cabin:'First',air:'',official:8223,ours:5344,city:'barcelona'},
+    {from:'AMS',to:'DXB',cabin:'Business',air:'',official:3526,ours:2000,city:'dubai'},
+    {from:'AMS',to:'DXB',cabin:'First',air:'',official:5934,ours:3800,city:'dubai'},
+    {from:'AUH',to:'ZRH',cabin:'First',air:'',official:7624,ours:4901,city:'zurich'},
+    {from:'DXB',to:'EZE',cabin:'First',air:'',official:10525,ours:7000,city:'buenosaires'},
+    /* waiting for prices: */
+    {from:'MOW',to:'DXB',cabin:'Business',air:'',official:null,ours:null,city:'dubai'},
+    {from:'PAR',to:'MOW',cabin:'Business',air:'',official:null,ours:null,city:'moscow'}
+  ].filter(f=>f.official&&f.ours);
+  const SKY={moscow:['#140f0c','#4a2d22','#c98c5a'],abudhabi:['#120e0b','#5a3a22','#d6a660'],london:['#101015','#3d3640','#b98f6e'],
+    barcelona:['#130d0a','#5c3220','#d39a5c'],zurich:['#0f1014','#373b45','#c3a07a'],buenosaires:['#120d0c','#4f2f2a','#cf9566'],dubai:['#120e0b','#5a3a22','#d6a660']};
+  const SIL='#0e0a07', G='#cbb07e';
+  const onion=(cx,by,r)=>`<rect x="${cx-r*.8}" y="${by}" width="${r*1.6}" height="${260-by}" fill="${SIL}"/><path d="M${cx-r},${by} C${cx-r},${by-r*1.3} ${cx},${by-r*1.4} ${cx},${by-r*2.3} C${cx},${by-r*1.4} ${cx+r},${by-r*1.3} ${cx+r},${by} Z" fill="${SIL}"/>`;
+  const spire=(x,top,w)=>`<path d="M${x-w},260 L${x-w},${top+40} Q${x-w},${top} ${x},${top-14} Q${x+w},${top} ${x+w},${top+40} L${x+w},260 Z" fill="${SIL}"/>`;
+  const merlons=(y)=>{let d='';for(let x=0;x<400;x+=16)d+=`<rect x="${x}" y="${y-8}" width="9" height="9" fill="${SIL}"/>`;return d+`<rect x="0" y="${y}" width="400" height="${260-y}" fill="${SIL}"/>`;};
+  const SCENES={
+    moscow:()=>`${merlons(222)}<rect x="74" y="118" width="44" height="142" fill="${SIL}"/><rect x="82" y="88" width="28" height="32" fill="${SIL}"/><polygon points="80,90 96,30 112,90" fill="${SIL}"/><circle cx="96" cy="104" r="7" fill="none" stroke="${G}" stroke-width="1.5"/><circle cx="96" cy="26" r="3.5" fill="${G}"/>
+      ${onion(250,150,22)}${onion(205,178,15)}${onion(296,182,15)}${onion(332,196,12)}<polygon points="240,150 250,96 260,150" fill="${SIL}"/><line x1="250" y1="96" x2="250" y2="84" stroke="${G}" stroke-width="1.5"/>`,
+    abudhabi:()=>`<rect x="40" y="196" width="320" height="64" fill="${SIL}"/><path d="M150,198 C150,128 250,128 250,198 Z" fill="${SIL}"/><line x1="200" y1="141" x2="200" y2="118" stroke="${G}" stroke-width="1.5"/><circle cx="200" cy="116" r="3" fill="${G}"/>
+      <path d="M86,198 C86,164 130,164 130,198 Z" fill="${SIL}"/><path d="M270,198 C270,164 314,164 314,198 Z" fill="${SIL}"/>
+      ${[48,352].map(x=>`<rect x="${x-5}" y="80" width="10" height="120" fill="${SIL}"/><rect x="${x-8}" y="118" width="16" height="4" fill="${SIL}"/><rect x="${x-8}" y="150" width="16" height="4" fill="${SIL}"/><path d="M${x-5},80 Q${x},62 ${x+5},80 Z" fill="${SIL}"/>`).join('')}
+      <rect x="0" y="232" width="400" height="28" fill="${SIL}" opacity=".6"/><line x1="120" y1="242" x2="280" y2="242" stroke="${G}" stroke-opacity=".5"/>`,
+    london:()=>`<rect x="140" y="184" width="170" height="76" fill="${SIL}"/>${[150,175,200,225,250,275,300].map(x=>`<polygon points="${x-3},184 ${x},170 ${x+3},184" fill="${SIL}"/>`).join('')}
+      <rect x="104" y="92" width="38" height="168" fill="${SIL}"/><rect x="108" y="72" width="30" height="22" fill="${SIL}"/><polygon points="108,72 123,22 138,72" fill="${SIL}"/><circle cx="123" cy="112" r="11" fill="none" stroke="${G}" stroke-width="1.6"/><line x1="123" y1="112" x2="123" y2="105" stroke="${G}"/><line x1="123" y1="112" x2="128" y2="112" stroke="${G}"/>
+      <circle cx="330" cy="150" r="64" fill="none" stroke="${SIL}" stroke-width="4"/>${Array.from({length:8},(_,i)=>{const a=i*Math.PI/8;return `<line x1="${330-64*Math.cos(a)}" y1="${150-64*Math.sin(a)}" x2="${330+64*Math.cos(a)}" y2="${150+64*Math.sin(a)}" stroke="${SIL}" stroke-width="1.4"/>`}).join('')}<polyline points="300,260 330,150 360,260" fill="none" stroke="${SIL}" stroke-width="5"/>`,
+    barcelona:()=>`<rect x="96" y="176" width="210" height="84" fill="${SIL}"/>${spire(124,92,10)}${spire(152,70,11)}${spire(201,34,15)}${spire(250,70,11)}${spire(278,92,10)}<line x1="201" y1="20" x2="201" y2="4" stroke="${G}" stroke-width="2"/><line x1="194" y1="11" x2="208" y2="11" stroke="${G}" stroke-width="2"/>
+      ${[0,40,330,365].map((x,i)=>`<rect x="${x}" y="${206+i%2*14}" width="36" height="60" fill="${SIL}"/>`).join('')}`,
+    zurich:()=>`<polygon points="0,206 50,150 92,182 150,118 214,176 270,128 330,170 400,140 400,260 0,260" fill="${SIL}" opacity=".45"/><polygon points="150,118 136,134 164,134" fill="#efe6d6" opacity=".35"/><polygon points="270,128 258,142 282,142" fill="#efe6d6" opacity=".35"/>
+      <rect x="136" y="110" width="30" height="112" fill="${SIL}"/><rect x="196" y="110" width="30" height="112" fill="${SIL}"/><path d="M136,110 Q151,84 166,110 Z" fill="${SIL}"/><path d="M196,110 Q211,84 226,110 Z" fill="${SIL}"/><rect x="166" y="160" width="30" height="62" fill="${SIL}"/>
+      <rect x="296" y="142" width="18" height="80" fill="${SIL}"/><polygon points="296,142 305,82 314,142" fill="${SIL}"/><rect x="20" y="186" width="90" height="36" fill="${SIL}"/><rect x="240" y="180" width="56" height="42" fill="${SIL}"/><rect x="314" y="190" width="80" height="32" fill="${SIL}"/>
+      <rect x="0" y="222" width="400" height="38" fill="${SIL}" opacity=".75"/>${[232,240,248].map((y,i)=>`<line x1="${80+i*30}" y1="${y}" x2="${320-i*30}" y2="${y}" stroke="${G}" stroke-opacity="${.45-i*.12}"/>`).join('')}`,
+    buenosaires:()=>`${[[0,170,46],[50,150,40],[94,190,38],[260,160,42],[306,140,46],[356,182,44]].map(([x,y,w])=>`<rect x="${x}" y="${y}" width="${w}" height="${260-y}" fill="${SIL}"/>`).join('')}
+      <polygon points="188,260 194,62 200,44 206,62 212,260" fill="${SIL}"/><rect x="186" y="246" width="28" height="14" fill="${SIL}"/><circle cx="200" cy="40" r="2.5" fill="${G}"/>
+      <rect x="0" y="236" width="400" height="24" fill="${SIL}"/>`,
+    dubai:()=>`<polygon points="196,260 196,80 200,20 204,80 204,260" fill="${SIL}"/><rect x="190" y="150" width="20" height="110" fill="${SIL}"/>${[[40,180,36],[90,150,30],[130,196,40],[250,170,34],[300,140,28],[340,190,50]].map(([x,y,w])=>`<rect x="${x}" y="${y}" width="${w}" height="${260-y}" fill="${SIL}"/>`).join('')}`
+  };
+  function art(f,i){
+    const [a,b,c]=SKY[f.city]||SKY.dubai, id='sky'+i;
+    return `<svg class="art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".62" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient>
+      <radialGradient id="${id}s"><stop offset="0" stop-color="#ffe6b8" stop-opacity=".9"/><stop offset=".25" stop-color="#f3c784" stop-opacity=".5"/><stop offset="1" stop-color="#f3c784" stop-opacity="0"/></radialGradient></defs>
+      <rect width="400" height="260" fill="url(#${id})"/><circle cx="${i%2?300:110}" cy="200" r="120" fill="url(#${id}s)"/>
+      ${SCENES[f.city]?SCENES[f.city]():''}</svg>`;
+  }
+  const money=n=>n.toLocaleString('en-US');
+  function cityName(code){ const a=byCode(code); return a? city(a) : code; }
+  function renderFares(){
+    const track=$('faresTrack');
+    track.innerHTML=FARES.map((f,i)=>{
+      const off=Math.round((1-f.ours/f.official)*100);
+      const cab=lang==='en'? (f.cabin==='First'?'First Class':'Business Class') : (f.cabin==='First'?'Первый класс':'Бизнес-класс');
+      return `<article class="fare">${art(f,i)}<div class="body">
+        <div class="tags"><span class="cab">${cab}</span><span class="off">−${off}%</span></div>
+        <h3>${cityName(f.from)} — ${cityName(f.to)}</h3>
+        <span class="meta">${f.from} → ${f.to}${f.air?' · '+f.air:''}</span>
+        <div class="price"><span class="old">${money(f.official)}</span><span class="new">${money(f.ours)}</span><span class="cur">USD</span></div>
+        <button type="button" class="go" data-i="${i}">${lang==='en'?'Request this route →':'Запросить этот маршрут →'}</button>
+      </div></article>`;}).join('');
+    $('faresDots').innerHTML=FARES.map((_,i)=>`<button type="button" aria-label="${i+1}" data-i="${i}"></button>`).join('');
+    syncDots();
+  }
+  function step(){ const c=$('faresTrack').querySelector('.fare'); return c? c.getBoundingClientRect().width+parseFloat(getComputedStyle($('faresTrack')).columnGap||24) : 300; }
+  function syncDots(){ const t=$('faresTrack'); const i=Math.round(t.scrollLeft/step()); $('faresDots').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-current',j===i)); }
+  $('faresTrack').addEventListener('scroll',()=>requestAnimationFrame(syncDots),{passive:true});
+  $('faresPrev').addEventListener('click',()=>$('faresTrack').scrollBy({left:-step(),behavior:'smooth'}));
+  $('faresNext').addEventListener('click',()=>$('faresTrack').scrollBy({left:step(),behavior:'smooth'}));
+  $('faresDots').addEventListener('click',e=>{const b=e.target.closest('button'); if(b) $('faresTrack').scrollTo({left:+b.dataset.i*step(),behavior:'smooth'});});
+  $('faresTrack').addEventListener('click',e=>{
+    const b=e.target.closest('.go'); if(!b) return; const f=FARES[+b.dataset.i];
+    [['f-from',f.from],['f-to',f.to]].forEach(([id,c])=>{const a=byCode(c), el=$(id); if(a){el.value=label(a); el.dataset.code=a.code;}});
+    $('f-cabin').value=f.cabin; updatePass();
+    $('request').scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  renderFares();
+
+
+  /* ---------- referral entry ---------- */
+  function goToForm(focusId){
+    $('request').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+    setTimeout(()=>{ try{ $(focusId).focus({preventScroll:true}); }catch(e){} },700);
+  }
+  $('inviteForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const v=$('inv-ref').value.trim();
+    if(v){ $('f-ref').value=v; updatePass(); goToForm('f-from'); }
+    else { $('inv-ref').focus(); }
+  });
+  document.querySelectorAll('[data-noref]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); goToForm('f-ref'); }));
+
+  setLang(lang==='en'?'en':'ru');
+  layout(); frame();
+})();
+</script>
+
+</body>
+</html>
